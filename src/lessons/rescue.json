@@ -1,0 +1,10 @@
+[
+  { "id": "rescue-1", "en": "Sorry, could you say that again, please?", "vi": "Xin lỗi, anh/chị nói lại được không?" },
+  { "id": "rescue-2", "en": "Could you speak a little more slowly, please?", "vi": "Anh/chị nói chậm hơn một chút được không?" },
+  { "id": "rescue-3", "en": "Could you put that another way?", "vi": "Anh/chị diễn đạt theo cách khác được không?" },
+  { "id": "rescue-4", "en": "Sorry, what does that mean?", "vi": "Xin lỗi, điều đó nghĩa là gì?" },
+  { "id": "rescue-5", "en": "Bear with me a moment. Let me think.", "vi": "Chờ tôi một chút. Để tôi suy nghĩ." },
+  { "id": "rescue-6", "en": "Could you show me on the drawing, please?", "vi": "Anh/chị chỉ cho tôi trên bản vẽ được không?" },
+  { "id": "rescue-7", "en": "Let me make sure I understand. We need to wait. Is that right?", "vi": "Để tôi xác nhận lại. Chúng ta cần chờ, đúng không?", "note": "Thay “We need to wait” bằng điều bạn vừa nghe được." },
+  { "id": "rescue-8", "en": "Just to confirm, are you happy for us to proceed?", "vi": "Xin xác nhận, anh/chị đồng ý để chúng tôi tiếp tục chứ?", "note": "Câu trả lời miệng không thay thế phê duyệt chính thức hay giấy phép làm việc." }
+]

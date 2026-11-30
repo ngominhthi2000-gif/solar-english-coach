@@ -1,0 +1,170 @@
+{
+  "day": 1,
+  "title": "Meeting John",
+  "titleVi": "Làm quen và câu cứu nguy",
+  "goal": "Giới thiệu ngắn về bản thân, hỏi thăm chuyên gia và nhờ nói lại khi chưa hiểu.",
+  "tip": "Người Anh hay nói “Not too bad” với nghĩa là khá ổn, không phải là tệ. Khi nghe từ lạ, hãy hỏi lại ngay, đừng gật đầu cho qua.",
+  "phrases": [
+    { "id": "d01-p1", "en": "Nice to meet you.", "vi": "Rất vui được gặp anh/chị." },
+    { "id": "d01-p2", "en": "How was your journey?", "vi": "Chuyến đi của anh/chị thế nào?", "note": "Dùng để mở đầu câu chuyện với người vừa đến." },
+    { "id": "d01-p3", "en": "I'm part of the site supervision team.", "vi": "Tôi thuộc nhóm giám sát hiện trường." },
+    { "id": "d01-p4", "en": "I'll be involved in testing and acceptance.", "vi": "Tôi sẽ tham gia thử nghiệm và nghiệm thu." },
+    { "id": "d01-p5", "en": "I have a background in hydropower.", "vi": "Tôi có nền tảng về thủy điện." },
+    { "id": "d01-p6", "en": "Floating solar is new to me.", "vi": "Điện mặt trời nổi còn mới với tôi." },
+    { "id": "d01-p7", "en": "I'm looking forward to working with you.", "vi": "Tôi rất mong được làm việc cùng anh/chị." }
+  ],
+  "patterns": [
+    {
+      "pattern": "I'm responsible for + danh từ / V-ing",
+      "vi": "Tôi chịu trách nhiệm về…",
+      "examples": [
+        { "id": "d01-s1a", "en": "I'm responsible for site supervision.", "vi": "Tôi chịu trách nhiệm giám sát hiện trường." },
+        { "id": "d01-s1b", "en": "I'm responsible for witnessing the tests.", "vi": "Tôi chịu trách nhiệm chứng kiến thử nghiệm." }
+      ]
+    },
+    {
+      "pattern": "I've worked as / in … for …",
+      "vi": "Tôi đã làm… được…",
+      "examples": [
+        { "id": "d01-s2a", "en": "I've worked as an electrical engineer for several years.", "vi": "Tôi đã làm kỹ sư điện được vài năm." },
+        { "id": "d01-s2b", "en": "I've worked in hydropower for several years.", "vi": "Tôi đã làm trong ngành thủy điện được vài năm." }
+      ]
+    },
+    {
+      "pattern": "Could you tell me about …?",
+      "vi": "Anh/chị có thể cho tôi biết về… không?",
+      "examples": [
+        { "id": "d01-s3a", "en": "Could you tell me about your role?", "vi": "Anh/chị có thể cho tôi biết về vai trò của mình không?" },
+        { "id": "d01-s3b", "en": "Could you tell me about your last project?", "vi": "Anh/chị có thể cho tôi biết về dự án gần đây nhất không?" }
+      ]
+    }
+  ],
+  "dialogue": [
+    { "id": "d01-d01", "speaker": "John", "en": "Good morning. I'm John, the electrical engineer. You must be Nam.", "vi": "Chào buổi sáng. Tôi là John, kỹ sư điện. Chắc anh là Nam." },
+    { "id": "d01-d02", "speaker": "Nam", "en": "Yes, that's right. Nice to meet you, John. How was your journey?", "vi": "Vâng, đúng rồi. Rất vui được gặp anh, John. Chuyến đi của anh thế nào?" },
+    { "id": "d01-d03", "speaker": "John", "en": "Not too bad, thanks. It was a bit long, but I'm glad to be here. What will you be doing on the project?", "vi": "Khá ổn, cảm ơn anh. Hơi dài một chút, nhưng tôi rất vui khi đã đến đây. Anh sẽ làm gì trong dự án?" },
+    { "id": "d01-d04", "speaker": "Nam", "en": "I'm part of the site supervision team. I'll also be involved in testing and acceptance.", "vi": "Tôi thuộc nhóm giám sát hiện trường. Tôi cũng sẽ tham gia thử nghiệm và nghiệm thu." },
+    { "id": "d01-d05", "speaker": "John", "en": "Brilliant. We'll be working together quite a lot, then. What's your background?", "vi": "Tuyệt vời. Vậy chúng ta sẽ làm việc cùng nhau khá nhiều. Trước đây anh làm về lĩnh vực gì?" },
+    { "id": "d01-d06", "speaker": "Nam", "en": "I'm an electrical engineer. I have a background in hydropower, but floating solar is new to me.", "vi": "Tôi là kỹ sư điện. Tôi có nền tảng về thủy điện, nhưng điện mặt trời nổi còn mới với tôi." },
+    { "id": "d01-d07", "speaker": "John", "en": "That's no problem. Your experience will come in handy when we test the switchgear.", "vi": "Không sao cả. Kinh nghiệm của anh sẽ có ích khi chúng ta thử nghiệm thiết bị đóng cắt." },
+    { "id": "d01-d08", "speaker": "Nam", "en": "Sorry, what does \"come in handy\" mean?", "vi": "Xin lỗi, “come in handy” nghĩa là gì?" },
+    { "id": "d01-d09", "speaker": "John", "en": "It means \"be useful\". Your experience will be very useful.", "vi": "Nghĩa là “có ích”. Kinh nghiệm của anh sẽ rất có ích." },
+    { "id": "d01-d10", "speaker": "Nam", "en": "I see, thank you. Could you tell me about your role?", "vi": "Tôi hiểu rồi, cảm ơn anh. Anh có thể cho tôi biết về vai trò của anh không?" },
+    { "id": "d01-d11", "speaker": "John", "en": "Of course. I look after the electrical design, and I'll support the team during commissioning.", "vi": "Tất nhiên. Tôi phụ trách thiết kế điện và sẽ hỗ trợ nhóm trong giai đoạn thử nghiệm, chạy thử và đưa vào vận hành." },
+    { "id": "d01-d12", "speaker": "Nam", "en": "That's great. I'm looking forward to working with you.", "vi": "Tuyệt quá. Tôi rất mong được làm việc cùng anh." }
+  ],
+  "checks": [
+    {
+      "question": "John nói gì về chuyến đi?",
+      "options": ["Rất tệ và mệt", "Khá ổn nhưng hơi dài", "Rất ngắn"],
+      "answer": 1,
+      "explain": "John nói: “Not too bad… a bit long”, nghĩa là khá ổn nhưng hơi dài."
+    },
+    {
+      "question": "Theo John, kinh nghiệm của Nam sẽ có ích khi nào?",
+      "options": ["Khi lắp phao", "Khi thử nghiệm thiết bị đóng cắt", "Khi thiết kế tấm pin"],
+      "answer": 1,
+      "explain": "John nói: “…when we test the switchgear”. Switchgear là thiết bị đóng cắt."
+    },
+    {
+      "question": "John phụ trách việc gì?",
+      "options": ["An toàn trên mặt nước", "Mua sắm vật tư", "Thiết kế điện và hỗ trợ thử nghiệm, chạy thử"],
+      "answer": 2,
+      "explain": "“Look after” ở đây nghĩa là phụ trách."
+    }
+  ],
+  "drills": [
+    {
+      "id": "d01-r1",
+      "question": "Could you tell me a bit about yourself?",
+      "questionVi": "Anh/chị giới thiệu một chút về bản thân được không?",
+      "hints": ["Tên và nghề nghiệp", "Nền tảng thủy điện"],
+      "sample": "I'm Nam. I'm an electrical engineer, and I have a background in hydropower.",
+      "sampleVi": "Tôi là Nam. Tôi là kỹ sư điện và có nền tảng về thủy điện.",
+      "followUp": {
+        "id": "d01-r1f",
+        "question": "How long have you worked as an engineer?",
+        "questionVi": "Anh/chị làm kỹ sư được bao lâu rồi?",
+        "hints": ["I've worked as … for …", "Nói số năm của bạn"],
+        "sample": "I've worked as an engineer for several years. Most of my experience is in hydropower.",
+        "sampleVi": "Tôi đã làm kỹ sư được vài năm. Phần lớn kinh nghiệm của tôi là về thủy điện."
+      }
+    },
+    {
+      "id": "d01-r2",
+      "question": "What will you be doing on this project?",
+      "questionVi": "Anh/chị sẽ làm gì trong dự án này?",
+      "hints": ["Nhóm giám sát hiện trường", "Thử nghiệm và nghiệm thu"],
+      "sample": "I'm part of the site supervision team. I'll also be involved in testing and acceptance.",
+      "sampleVi": "Tôi thuộc nhóm giám sát hiện trường. Tôi cũng sẽ tham gia thử nghiệm và nghiệm thu.",
+      "followUp": {
+        "id": "d01-r2f",
+        "question": "Which part are you most interested in?",
+        "questionVi": "Anh/chị quan tâm đến phần nào nhất?",
+        "hints": ["I'm most interested in …", "Thêm một lý do"],
+        "sample": "I'm most interested in the electrical tests. I'd like to learn more about inverters.",
+        "sampleVi": "Tôi quan tâm nhất đến các thử nghiệm điện. Tôi muốn tìm hiểu thêm về inverter."
+      }
+    },
+    {
+      "id": "d01-r3",
+      "question": "Have you worked on a floating solar project before?",
+      "questionVi": "Anh/chị đã từng làm dự án điện mặt trời nổi chưa?",
+      "hints": ["Chưa, còn mới với tôi", "Nhưng có kinh nghiệm thủy điện"],
+      "sample": "No, not yet. Floating solar is new to me, but I have experience in hydropower.",
+      "sampleVi": "Chưa. Điện mặt trời nổi còn mới với tôi, nhưng tôi có kinh nghiệm về thủy điện.",
+      "followUp": {
+        "id": "d01-r3f",
+        "question": "What would you like to learn first?",
+        "questionVi": "Anh/chị muốn tìm hiểu điều gì đầu tiên?",
+        "hints": ["First, I'd like to …", "Cách toàn hệ thống hoạt động"],
+        "sample": "First, I'd like to understand how the whole system works.",
+        "sampleVi": "Trước tiên, tôi muốn hiểu toàn bộ hệ thống hoạt động thế nào."
+      }
+    },
+    {
+      "id": "d01-r4",
+      "question": "I've just arrived from Manchester. It's my first time in Vietnam.",
+      "questionVi": "Tôi vừa từ Manchester đến. Đây là lần đầu tôi đến Việt Nam.",
+      "hints": ["Chào mừng", "Hỏi về chuyến đi"],
+      "sample": "Welcome to Vietnam! How was your journey?",
+      "sampleVi": "Chào mừng đến Việt Nam! Chuyến đi của anh/chị thế nào?",
+      "followUp": {
+        "id": "d01-r4f",
+        "question": "It was fine, thanks. Is there any local food I should try?",
+        "questionVi": "Ổn, cảm ơn. Có món ăn địa phương nào tôi nên thử không?",
+        "hints": ["You should try …", "Nói món đó thế nào"],
+        "sample": "You should try the noodle soup. It's very popular here, and I think you'll like it.",
+        "sampleVi": "Anh/chị nên thử món bún, phở. Món này rất phổ biến ở đây, tôi nghĩ anh/chị sẽ thích."
+      }
+    },
+    {
+      "id": "d01-r5",
+      "question": "Let's sort out the paperwork, and then we can crack on.",
+      "questionVi": "Hãy làm xong giấy tờ, rồi chúng ta có thể bắt tay vào việc ngay.",
+      "hints": ["Giả sử bạn chưa hiểu “crack on”", "Hỏi lại nghĩa"],
+      "sample": "Sorry, what does \"crack on\" mean?",
+      "sampleVi": "Xin lỗi, “crack on” nghĩa là gì?",
+      "followUp": {
+        "id": "d01-r5f",
+        "question": "It means \"get on with the work\". So, what should we do first?",
+        "questionVi": "Nghĩa là “bắt tay vào việc”. Vậy chúng ta nên làm gì trước?",
+        "hints": ["Cảm ơn", "Xác nhận: làm giấy tờ trước"],
+        "sample": "I see, thank you. We should do the paperwork first. Is that right?",
+        "sampleVi": "Tôi hiểu rồi, cảm ơn. Chúng ta nên làm giấy tờ trước. Đúng không?"
+      }
+    }
+  ],
+  "roleplay": {
+    "title": "Gặp John lần đầu",
+    "situation": "We are meeting for the first time at a fictional floating solar project in Vietnam. You have just arrived from the UK. I am an electrical engineer with a background in hydropower. I will work in site supervision, testing and acceptance.",
+    "role": "You are John, a friendly British electrical engineer.",
+    "topics": [
+      "my job and experience",
+      "my role on the project",
+      "what I would like to learn",
+      "your journey and your first time in Vietnam",
+      "use one common British expression, so I can practise asking what it means"
+    ]
+  }
+}
