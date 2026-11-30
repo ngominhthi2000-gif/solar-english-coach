@@ -3,6 +3,25 @@ const FILES = __FILES__
 const CACHE = 'solar-english-coach'
 const keyFor = (path) => new URL(`${path}?rev=${FILES[path]}`, self.registration.scope).href
 
+// Mạng hoặc máy chủ lỗi tạm thời thì thử lại, tối đa 5 lần cho mỗi file.
+async function download(path) {
+  for (let attempt = 1; ; attempt++) {
+    try {
+      const response = await fetch(new URL(path, self.registration.scope), {
+        cache: 'reload',
+        signal: AbortSignal.timeout(20000),
+      })
+      if (!response.ok) throw new Error(`Không tải được ${path}: ${response.status}`)
+      // Đọc hết nội dung trước khi lưu, để mất mạng giữa chừng cũng được thử lại.
+      const body = await response.blob()
+      return new Response(body, { headers: { 'Content-Type': response.headers.get('Content-Type') || body.type } })
+    } catch (error) {
+      if (attempt === 5) throw error
+      await new Promise((resolve) => setTimeout(resolve, 500 * 2 ** (attempt - 1)))
+    }
+  }
+}
+
 self.addEventListener('install', (event) => {
   event.waitUntil((async () => {
     const cache = await caches.open(CACHE)
@@ -13,9 +32,7 @@ self.addEventListener('install', (event) => {
     // Chỉ tải file mới hoặc đã đổi, mỗi lượt 6 file.
     while (missing.length) {
       await Promise.all(missing.splice(0, 6).map(async (path) => {
-        const response = await fetch(new URL(path, self.registration.scope), { cache: 'reload' })
-        if (!response.ok) throw new Error(`Không tải được ${path}`)
-        await cache.put(keyFor(path), response)
+        await cache.put(keyFor(path), await download(path))
       }))
     }
   })())

@@ -1,4 +1,4 @@
-import { StrictMode, useEffect, useState } from 'react'
+import { StrictMode, useCallback, useEffect, useState } from 'react'
 import { createRoot } from 'react-dom/client'
 import { stopAudio } from './audio'
 import { getLesson } from './lessons'
@@ -20,21 +20,53 @@ const readRoute = () => location.hash.replace(/^#\/?/, '').split('/')
 
 function UpdateBanner() {
   const [waiting, setWaiting] = useState<ServiceWorker | null>(null)
+  const [registration, setRegistration] = useState<ServiceWorkerRegistration | null>(null)
+  const [failed, setFailed] = useState(false)
+
+  const start = useCallback(async () => {
+    const reg = await navigator.serviceWorker.register('./sw.js')
+    setRegistration(reg)
+    const check = () => {
+      // Lần cài đầu tiên chưa có bản cũ nên không cần báo cập nhật.
+      if (reg.waiting && navigator.serviceWorker.controller) setWaiting(reg.waiting)
+    }
+    const watched = new Set<ServiceWorker>()
+    const watch = () => {
+      const worker = reg.installing
+      if (!worker || watched.has(worker)) return
+      watched.add(worker)
+      setFailed(false)
+      let installed = false
+      worker.addEventListener('statechange', () => {
+        if (worker.state === 'installed') installed = true
+        // Bị loại trước khi cài xong nghĩa là tải chưa đủ. Phần đã tải vẫn được giữ.
+        if (worker.state === 'redundant' && !installed) setFailed(true)
+        check()
+      })
+    }
+    check()
+    watch()
+    reg.addEventListener('updatefound', watch)
+  }, [])
 
   useEffect(() => {
     if (!import.meta.env.PROD || !('serviceWorker' in navigator)) return
-    navigator.serviceWorker.register('./sw.js').then((registration) => {
-      const check = () => {
-        // Lần cài đầu tiên chưa có bản cũ nên không cần báo cập nhật.
-        if (registration.waiting && navigator.serviceWorker.controller) setWaiting(registration.waiting)
-      }
-      check()
-      registration.addEventListener('updatefound', () => {
-        registration.installing?.addEventListener('statechange', check)
-      })
-    }).catch((error) => console.error('Không bật được chế độ offline', error))
-  }, [])
+    start().catch((error) => console.error('Không bật được chế độ offline', error))
+  }, [start])
 
+  if (failed && !waiting) {
+    return (
+      <div className="banner" role="status">
+        <span>Chưa tải xong bài để học khi mất mạng.</span>
+        <button className="btn small" onClick={() => {
+          setFailed(false)
+          // Nếu lần cài đầu bị lỗi thì phải đăng ký lại; có bản cũ rồi thì chỉ cần kiểm tra bản mới.
+          const retry = registration?.active ? registration.update() : start()
+          retry.catch(() => setFailed(true))
+        }}>Tải tiếp</button>
+      </div>
+    )
+  }
   if (!waiting) return null
   return (
     <div className="banner" role="status">
