@@ -1,0 +1,324 @@
+{
+  "day": 2,
+  "title": "My work",
+  "titleVi": "Công việc ở nhà máy thủy điện",
+  "goal": "Kể về công việc hằng ngày và giải thích đơn giản cách nhà máy thủy điện phát điện.",
+  "tip": "Khi giải thích một quy trình, hãy dùng First… Then… After that… Nói 3 câu ngắn sẽ dễ hiểu hơn một câu dài. Chỉ mô tả chung, không nêu thông số của nhà máy thật.",
+  "phrases": [
+    {
+      "id": "d02-p1",
+      "en": "I look after the electrical equipment.",
+      "vi": "Tôi phụ trách thiết bị điện."
+    },
+    {
+      "id": "d02-p2",
+      "en": "I carry out routine inspections.",
+      "vi": "Tôi thực hiện kiểm tra định kỳ."
+    },
+    {
+      "id": "d02-p3",
+      "en": "We keep an eye on the alarms.",
+      "vi": "Chúng tôi luôn theo dõi các cảnh báo.",
+      "note": "“Keep an eye on” nghĩa là để ý, theo dõi."
+    },
+    {
+      "id": "d02-p4",
+      "en": "We do most of the maintenance during planned outages.",
+      "vi": "Chúng tôi bảo trì phần lớn trong các đợt ngừng máy theo kế hoạch."
+    },
+    {
+      "id": "d02-p5",
+      "en": "We need to find the cause of the fault.",
+      "vi": "Chúng ta cần tìm nguyên nhân sự cố."
+    },
+    {
+      "id": "d02-p6",
+      "en": "I keep records of the tests.",
+      "vi": "Tôi lưu hồ sơ các thử nghiệm."
+    },
+    {
+      "id": "d02-p7",
+      "en": "I work closely with the operations team.",
+      "vi": "Tôi phối hợp chặt chẽ với nhóm vận hành."
+    }
+  ],
+  "patterns": [
+    {
+      "pattern": "I usually + động từ",
+      "vi": "Tôi thường… (việc hằng ngày)",
+      "examples": [
+        {
+          "id": "d02-s1a",
+          "en": "I usually check the alarms first.",
+          "vi": "Tôi thường kiểm tra các cảnh báo trước tiên."
+        },
+        {
+          "id": "d02-s1b",
+          "en": "I usually write a short report after the inspection.",
+          "vi": "Tôi thường viết một báo cáo ngắn sau khi kiểm tra."
+        }
+      ]
+    },
+    {
+      "pattern": "First, … Then, … After that, …",
+      "vi": "Đầu tiên… Sau đó… Tiếp theo…",
+      "examples": [
+        {
+          "id": "d02-s2a",
+          "en": "First, we check the records. Then, we inspect the equipment.",
+          "vi": "Đầu tiên, chúng tôi xem hồ sơ. Sau đó, chúng tôi kiểm tra thiết bị."
+        },
+        {
+          "id": "d02-s2b",
+          "en": "First, we find the cause. After that, we plan the repair.",
+          "vi": "Đầu tiên, chúng tôi tìm nguyên nhân. Tiếp theo, chúng tôi lập kế hoạch sửa chữa."
+        }
+      ]
+    },
+    {
+      "pattern": "A drives / raises / protects B",
+      "vi": "A làm quay / nâng / bảo vệ B (mô tả chức năng)",
+      "examples": [
+        {
+          "id": "d02-s3a",
+          "en": "The turbine drives the generator.",
+          "vi": "Tua-bin làm quay máy phát."
+        },
+        {
+          "id": "d02-s3b",
+          "en": "The transformer raises the voltage.",
+          "vi": "Máy biến áp nâng điện áp."
+        }
+      ]
+    }
+  ],
+  "dialogue": [
+    {
+      "id": "d02-d01",
+      "speaker": "John",
+      "en": "So, Nam, what does a normal day look like at a hydropower plant?",
+      "vi": "Nam này, một ngày bình thường ở nhà máy thủy điện thế nào?"
+    },
+    {
+      "id": "d02-d02",
+      "speaker": "Nam",
+      "en": "I usually check the alarms and records first. Then, I carry out routine inspections.",
+      "vi": "Tôi thường kiểm tra các cảnh báo và hồ sơ trước. Sau đó, tôi đi kiểm tra định kỳ."
+    },
+    {
+      "id": "d02-d03",
+      "speaker": "John",
+      "en": "Right. And which equipment do you look after?",
+      "vi": "Vâng. Anh phụ trách thiết bị nào?"
+    },
+    {
+      "id": "d02-d04",
+      "speaker": "Nam",
+      "en": "I look after the electrical equipment, such as generators, transformers and switchgear.",
+      "vi": "Tôi phụ trách thiết bị điện, như máy phát, máy biến áp và thiết bị đóng cắt."
+    },
+    {
+      "id": "d02-d05",
+      "speaker": "John",
+      "en": "I've mostly worked on solar projects. How does a hydropower plant generate electricity?",
+      "vi": "Tôi chủ yếu làm các dự án điện mặt trời. Nhà máy thủy điện phát điện thế nào?"
+    },
+    {
+      "id": "d02-d06",
+      "speaker": "Nam",
+      "en": "First, water turns the turbine. Then, the turbine drives the generator. After that, the transformer raises the voltage.",
+      "vi": "Đầu tiên, nước làm quay tua-bin. Sau đó, tua-bin làm quay máy phát. Tiếp theo, máy biến áp nâng điện áp."
+    },
+    {
+      "id": "d02-d07",
+      "speaker": "John",
+      "en": "That's very clear, thank you. What do you do if there's a fault?",
+      "vi": "Rất rõ ràng, cảm ơn anh. Khi có sự cố, anh làm gì?"
+    },
+    {
+      "id": "d02-d08",
+      "speaker": "Nam",
+      "en": "We follow the procedure. We make sure the area is safe, and then we find the cause.",
+      "vi": "Chúng tôi làm theo quy trình. Chúng tôi bảo đảm khu vực an toàn, rồi mới tìm nguyên nhân."
+    },
+    {
+      "id": "d02-d09",
+      "speaker": "John",
+      "en": "Good. On this project, we'll need to keep an eye on the inverters as well.",
+      "vi": "Tốt. Ở dự án này, chúng ta cũng cần theo dõi các inverter."
+    },
+    {
+      "id": "d02-d10",
+      "speaker": "Nam",
+      "en": "Sorry, does \"keep an eye on\" mean \"watch carefully\"?",
+      "vi": "Xin lỗi, “keep an eye on” có nghĩa là “theo dõi cẩn thận” không?"
+    },
+    {
+      "id": "d02-d11",
+      "speaker": "John",
+      "en": "Yes, exactly.",
+      "vi": "Đúng vậy."
+    },
+    {
+      "id": "d02-d12",
+      "speaker": "Nam",
+      "en": "I see. I'd like to learn more about inverters.",
+      "vi": "Tôi hiểu rồi. Tôi muốn tìm hiểu thêm về inverter."
+    }
+  ],
+  "checks": [
+    {
+      "question": "Nam thường làm gì đầu tiên?",
+      "options": [
+        "Viết báo cáo",
+        "Kiểm tra các cảnh báo và hồ sơ",
+        "Sửa inverter"
+      ],
+      "answer": 1,
+      "explain": "Nam nói: “I usually check the alarms and records first.”"
+    },
+    {
+      "question": "Khi có sự cố, Nam làm gì trước khi tìm nguyên nhân?",
+      "options": [
+        "Bảo đảm khu vực an toàn",
+        "Khởi động lại máy",
+        "Gọi cho John"
+      ],
+      "answer": 0,
+      "explain": "Nam nói: “We make sure the area is safe, and then we find the cause.”"
+    },
+    {
+      "question": "John muốn theo dõi thêm thiết bị nào?",
+      "options": [
+        "Tua-bin",
+        "Máy phát",
+        "Inverter"
+      ],
+      "answer": 2,
+      "explain": "John nói: “We'll need to keep an eye on the inverters as well.”"
+    }
+  ],
+  "drills": [
+    {
+      "id": "d02-r1",
+      "question": "What does a normal day look like for you?",
+      "questionVi": "Một ngày làm việc bình thường của anh/chị thế nào?",
+      "hints": [
+        "I usually … first",
+        "Then, …"
+      ],
+      "sample": "I usually check the alarms first. Then, I carry out routine inspections.",
+      "sampleVi": "Tôi thường kiểm tra các cảnh báo trước. Sau đó, tôi đi kiểm tra định kỳ.",
+      "followUp": {
+        "id": "d02-r1f",
+        "question": "Which part of your job do you enjoy most?",
+        "questionVi": "Anh/chị thích phần nào nhất trong công việc?",
+        "hints": [
+          "I enjoy …",
+          "Thêm because"
+        ],
+        "sample": "I enjoy testing equipment because I learn something new each time.",
+        "sampleVi": "Tôi thích thử nghiệm thiết bị vì mỗi lần tôi lại học được điều mới."
+      }
+    },
+    {
+      "id": "d02-r2",
+      "question": "Which equipment do you look after?",
+      "questionVi": "Anh/chị phụ trách thiết bị nào?",
+      "hints": [
+        "I look after …",
+        "Kể 2–3 thiết bị"
+      ],
+      "sample": "I look after electrical equipment, such as transformers and switchgear.",
+      "sampleVi": "Tôi phụ trách thiết bị điện, như máy biến áp và thiết bị đóng cắt.",
+      "followUp": {
+        "id": "d02-r2f",
+        "question": "How do you know when there's a problem?",
+        "questionVi": "Làm sao anh/chị biết khi có vấn đề?",
+        "hints": [
+          "Cảnh báo",
+          "Kiểm tra định kỳ"
+        ],
+        "sample": "We check the alarms, and we also find problems during routine inspections.",
+        "sampleVi": "Chúng tôi kiểm tra các cảnh báo và cũng phát hiện vấn đề khi kiểm tra định kỳ."
+      }
+    },
+    {
+      "id": "d02-r3",
+      "question": "How does a hydropower plant work?",
+      "questionVi": "Nhà máy thủy điện hoạt động thế nào?",
+      "hints": [
+        "Nước → tua-bin → máy phát",
+        "First, … Then, …"
+      ],
+      "sample": "First, water turns the turbine. Then, the turbine drives the generator.",
+      "sampleVi": "Đầu tiên, nước làm quay tua-bin. Sau đó, tua-bin làm quay máy phát.",
+      "followUp": {
+        "id": "d02-r3f",
+        "question": "And what does the transformer do?",
+        "questionVi": "Còn máy biến áp làm gì?",
+        "hints": [
+          "The transformer raises …",
+          "Trước khi đưa lên lưới"
+        ],
+        "sample": "The transformer raises the voltage before the power goes to the grid.",
+        "sampleVi": "Máy biến áp nâng điện áp trước khi đưa điện lên lưới."
+      }
+    },
+    {
+      "id": "d02-r4",
+      "question": "What do you do when there's a fault?",
+      "questionVi": "Khi có sự cố, anh/chị làm gì?",
+      "hints": [
+        "Theo quy trình",
+        "An toàn trước, nguyên nhân sau"
+      ],
+      "sample": "We follow the procedure. We make sure the area is safe, and then we find the cause.",
+      "sampleVi": "Chúng tôi làm theo quy trình. Chúng tôi bảo đảm khu vực an toàn, rồi mới tìm nguyên nhân.",
+      "followUp": {
+        "id": "d02-r4f",
+        "question": "And what do you do after the repair?",
+        "questionVi": "Sau khi sửa chữa thì sao?",
+        "hints": [
+          "Thử nghiệm thiết bị",
+          "Lưu hồ sơ kết quả"
+        ],
+        "sample": "We test the equipment and keep a record of the results.",
+        "sampleVi": "Chúng tôi thử nghiệm thiết bị và lưu hồ sơ kết quả."
+      }
+    },
+    {
+      "id": "d02-r5",
+      "question": "How is hydropower different from solar power?",
+      "questionVi": "Thủy điện khác điện mặt trời thế nào?",
+      "hints": [
+        "Thủy điện dùng nước",
+        "Điện mặt trời dùng ánh sáng"
+      ],
+      "sample": "Hydropower uses moving water, but solar power uses sunlight.",
+      "sampleVi": "Thủy điện dùng dòng nước chảy, còn điện mặt trời dùng ánh sáng mặt trời.",
+      "followUp": {
+        "id": "d02-r5f",
+        "question": "What do they have in common?",
+        "questionVi": "Hai loại này có điểm gì giống nhau?",
+        "hints": [
+          "Both use …",
+          "Máy biến áp, thiết bị đóng cắt"
+        ],
+        "sample": "Both use transformers and switchgear to connect to the grid.",
+        "sampleVi": "Cả hai đều dùng máy biến áp và thiết bị đóng cắt để đấu nối lưới."
+      }
+    }
+  ],
+  "roleplay": {
+    "title": "Kể về công việc",
+    "situation": "We are having a short break at a fictional floating solar project. You have worked mostly on solar projects. You want to learn about my general work in hydropower. Ask only general questions, not plant data.",
+    "role": "You are John, a friendly British electrical engineer.",
+    "topics": [
+      "my normal working day",
+      "the type of equipment I look after",
+      "how hydropower works in simple steps",
+      "how hydropower and solar power are different or similar"
+    ]
+  }
+}

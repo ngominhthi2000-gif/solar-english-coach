@@ -1,0 +1,345 @@
+{
+  "day": 6,
+  "title": "Numbers and drawings",
+  "titleVi": "Số, đơn vị và sơ đồ một sợi",
+  "goal": "Đọc, nghe và xác nhận số, đơn vị, ngày giờ và ký hiệu trên sơ đồ một sợi.",
+  "tip": "Trong tiếng Anh, dấu chấm là dấu thập phân: 1.5 là một phẩy năm, còn 1,500 là một nghìn năm trăm. Với người Anh, “half two” là 2 giờ 30 và 3/4 là ngày 3 tháng 4.",
+  "phrases": [
+    {
+      "id": "d06-p1",
+      "en": "The rated voltage is 33 kV.",
+      "vi": "Điện áp định mức là 33 kV.",
+      "note": "Đọc là “thirty-three kilovolts”.",
+      "say": "The rated voltage is thirty-three kilovolts."
+    },
+    {
+      "id": "d06-p2",
+      "en": "The frequency is 50 Hz.",
+      "vi": "Tần số là 50 Hz.",
+      "note": "Đọc là “fifty hertz”.",
+      "say": "The frequency is fifty hertz."
+    },
+    {
+      "id": "d06-p3",
+      "en": "The reading is 0.5 ohms.",
+      "vi": "Giá trị đo là 0,5 ôm.",
+      "note": "Người Anh thường đọc 0.5 là “nought point five”. “Zero point five” cũng đúng.",
+      "say": "The reading is nought point five ohms."
+    },
+    {
+      "id": "d06-p4",
+      "en": "The transformer is rated at 2.5 MVA.",
+      "vi": "Máy biến áp có công suất định mức 2,5 MVA.",
+      "note": "MVA đọc từng chữ cái: “M-V-A”.",
+      "say": "The transformer is rated at two point five MVA."
+    },
+    {
+      "id": "d06-p5",
+      "en": "Could you show me on the single-line diagram?",
+      "vi": "Anh/chị chỉ trên sơ đồ một sợi được không?",
+      "note": "Single-line diagram viết tắt là SLD."
+    },
+    {
+      "id": "d06-p6",
+      "en": "Which revision are we using?",
+      "vi": "Chúng ta đang dùng bản sửa đổi nào?",
+      "note": "Luôn kiểm tra số bản sửa đổi trước khi dùng bản vẽ."
+    },
+    {
+      "id": "d06-p7",
+      "en": "The meeting is at half two.",
+      "vi": "Cuộc họp lúc 2 giờ 30.",
+      "note": "Trong tiếng Anh-Anh, “half two” là 2:30, không phải 1:30."
+    }
+  ],
+  "patterns": [
+    {
+      "pattern": "What's the … of …?",
+      "vi": "… của … là bao nhiêu?",
+      "examples": [
+        {
+          "id": "d06-s1a",
+          "en": "What's the rating of this transformer?",
+          "vi": "Công suất định mức của máy biến áp này là bao nhiêu?"
+        },
+        {
+          "id": "d06-s1b",
+          "en": "What's the rated voltage of this switchgear?",
+          "vi": "Điện áp định mức của thiết bị đóng cắt này là bao nhiêu?"
+        }
+      ]
+    },
+    {
+      "pattern": "A is connected to B",
+      "vi": "A được nối với B",
+      "examples": [
+        {
+          "id": "d06-s2a",
+          "en": "The transformer is connected to the busbar.",
+          "vi": "Máy biến áp được nối với thanh cái."
+        },
+        {
+          "id": "d06-s2b",
+          "en": "The inverter is connected to the transformer.",
+          "vi": "Inverter được nối với máy biến áp."
+        }
+      ]
+    },
+    {
+      "pattern": "Is that … or …?",
+      "vi": "Đó là… hay…?",
+      "examples": [
+        {
+          "id": "d06-s3a",
+          "en": "Is that thirteen or thirty?",
+          "vi": "Đó là 13 hay 30?"
+        },
+        {
+          "id": "d06-s3b",
+          "en": "Is that volts or kilovolts?",
+          "vi": "Đó là vôn hay ki-lô-vôn?"
+        }
+      ]
+    }
+  ],
+  "dialogue": [
+    {
+      "id": "d06-d01",
+      "speaker": "John",
+      "en": "Have you got the single-line diagram, Nam? Which revision is it?",
+      "vi": "Nam, anh có sơ đồ một sợi không? Bản sửa đổi nào vậy?"
+    },
+    {
+      "id": "d06-d02",
+      "speaker": "Nam",
+      "en": "Yes, I have. It's revision C.",
+      "vi": "Có. Đây là bản sửa đổi C."
+    },
+    {
+      "id": "d06-d03",
+      "speaker": "John",
+      "en": "Good, that's the latest one. Could you find transformer T1? What's its rating?",
+      "vi": "Tốt, đó là bản mới nhất. Anh tìm máy biến áp T1 được không? Công suất định mức là bao nhiêu?",
+      "say": "Good, that's the latest one. Could you find transformer T one? What's its rating?"
+    },
+    {
+      "id": "d06-d04",
+      "speaker": "Nam",
+      "en": "It's rated at 2.5 MVA.",
+      "vi": "Công suất định mức là 2,5 MVA.",
+      "say": "It's rated at two point five MVA."
+    },
+    {
+      "id": "d06-d05",
+      "speaker": "John",
+      "en": "And what voltage does it step up to?",
+      "vi": "Máy nâng lên điện áp bao nhiêu?"
+    },
+    {
+      "id": "d06-d06",
+      "speaker": "Nam",
+      "en": "It steps the voltage up from 800 V to 33 kV.",
+      "vi": "Máy nâng điện áp từ 800 V lên 33 kV.",
+      "say": "It steps the voltage up from eight hundred volts to thirty-three kilovolts."
+    },
+    {
+      "id": "d06-d07",
+      "speaker": "John",
+      "en": "That's right. And what's between the transformer and the busbar?",
+      "vi": "Đúng rồi. Giữa máy biến áp và thanh cái có gì?"
+    },
+    {
+      "id": "d06-d08",
+      "speaker": "Nam",
+      "en": "Circuit breaker Q1. It's connected to the 33 kV busbar.",
+      "vi": "Máy cắt Q1. Máy cắt này được nối với thanh cái 33 kV.",
+      "say": "Circuit breaker Q one. It's connected to the thirty-three kilovolt busbar."
+    },
+    {
+      "id": "d06-d09",
+      "speaker": "John",
+      "en": "Great. Let's go through the rest at half two.",
+      "vi": "Tốt. Chúng ta xem phần còn lại lúc 2 giờ 30 nhé."
+    },
+    {
+      "id": "d06-d10",
+      "speaker": "Nam",
+      "en": "Just to confirm, is that two thirty this afternoon?",
+      "vi": "Để xác nhận, là 2 giờ 30 chiều nay phải không?"
+    },
+    {
+      "id": "d06-d11",
+      "speaker": "John",
+      "en": "Yes, that's it. And please bring the test report dated the third of April.",
+      "vi": "Đúng vậy. Anh mang theo báo cáo thử nghiệm ngày 3 tháng 4 nhé."
+    },
+    {
+      "id": "d06-d12",
+      "speaker": "Nam",
+      "en": "Of course. Half two, with the report from the third of April.",
+      "vi": "Vâng. 2 giờ 30, cùng báo cáo ngày 3 tháng 4."
+    }
+  ],
+  "checks": [
+    {
+      "question": "Bản vẽ đang dùng là bản sửa đổi nào?",
+      "options": [
+        "Bản A",
+        "Bản T",
+        "Bản C"
+      ],
+      "answer": 2,
+      "explain": "Nam nói: “It's revision C.”"
+    },
+    {
+      "question": "Máy biến áp T1 có công suất định mức bao nhiêu?",
+      "options": [
+        "2,5 MVA",
+        "25 MVA",
+        "33 MVA"
+      ],
+      "answer": 0,
+      "explain": "“Two point five M-V-A” là 2,5 MVA. Dấu chấm trong tiếng Anh là dấu thập phân."
+    },
+    {
+      "question": "Họ gặp lại lúc mấy giờ?",
+      "options": [
+        "1 giờ 30",
+        "2 giờ 30",
+        "2 giờ đúng"
+      ],
+      "answer": 1,
+      "explain": "“Half two” là cách nói ngắn của “half past two”, tức 2 giờ 30."
+    }
+  ],
+  "drills": [
+    {
+      "id": "d06-r1",
+      "question": "What's the rated voltage of this busbar? It says 33 kV on the drawing, doesn't it?",
+      "questionVi": "Điện áp định mức của thanh cái này là bao nhiêu? Bản vẽ ghi 33 kV phải không?",
+      "hints": [
+        "Xác nhận",
+        "Đọc đủ: thirty-three kilovolts"
+      ],
+      "sample": "Yes, that's right. The rated voltage is 33 kV.",
+      "sampleVi": "Đúng vậy. Điện áp định mức là 33 kV.",
+      "questionSay": "What's the rated voltage of this busbar? It says thirty-three kilovolts on the drawing, doesn't it?",
+      "sampleSay": "Yes, that's right. The rated voltage is thirty-three kilovolts.",
+      "followUp": {
+        "id": "d06-r1f",
+        "question": "And what's the frequency here in Vietnam?",
+        "questionVi": "Còn tần số ở Việt Nam là bao nhiêu?",
+        "hints": [
+          "50 Hz",
+          "Đọc: fifty hertz"
+        ],
+        "sample": "The frequency is 50 Hz.",
+        "sampleVi": "Tần số là 50 Hz.",
+        "sampleSay": "The frequency is fifty hertz."
+      }
+    },
+    {
+      "id": "d06-r2",
+      "question": "The reading is nought point five ohms.",
+      "questionVi": "Giá trị đo là 0,5 ôm.",
+      "hints": [
+        "Xác nhận số",
+        "Nhắc lại: zero point five"
+      ],
+      "sample": "Just to confirm, is that zero point five ohms?",
+      "sampleVi": "Để xác nhận, là 0,5 ôm phải không?",
+      "followUp": {
+        "id": "d06-r2f",
+        "question": "Yes, that's right. Please write it down in the test record.",
+        "questionVi": "Đúng rồi. Anh/chị ghi vào hồ sơ thử nghiệm nhé.",
+        "hints": [
+          "Đồng ý",
+          "Nhắc lại giá trị và đơn vị"
+        ],
+        "sample": "Of course. I'll write down 0.5 ohms.",
+        "sampleVi": "Vâng. Tôi sẽ ghi 0,5 ôm.",
+        "sampleSay": "Of course. I'll write down nought point five ohms."
+      }
+    },
+    {
+      "id": "d06-r3",
+      "question": "Could you tell me what transformer T1 does?",
+      "questionVi": "Anh/chị cho biết máy biến áp T1 có chức năng gì?",
+      "hints": [
+        "It steps up …",
+        "Từ 800 V lên 33 kV"
+      ],
+      "sample": "It steps the voltage up from 800 V to 33 kV.",
+      "sampleVi": "Máy nâng điện áp từ 800 V lên 33 kV.",
+      "questionSay": "Could you tell me what transformer T one does?",
+      "sampleSay": "It steps the voltage up from eight hundred volts to thirty-three kilovolts.",
+      "followUp": {
+        "id": "d06-r3f",
+        "question": "And what is it connected to?",
+        "questionVi": "Máy được nối với gì?",
+        "hints": [
+          "It's connected to …",
+          "Thanh cái, qua máy cắt Q1"
+        ],
+        "sample": "It's connected to the busbar through circuit breaker Q1.",
+        "sampleVi": "Máy được nối với thanh cái qua máy cắt Q1.",
+        "sampleSay": "It's connected to the busbar through circuit breaker Q one."
+      }
+    },
+    {
+      "id": "d06-r4",
+      "question": "Shall we meet at half three?",
+      "questionVi": "Chúng ta gặp lúc 3 giờ 30 nhé?",
+      "hints": [
+        "Xác nhận: three thirty",
+        "Hỏi chiều nay phải không"
+      ],
+      "sample": "Yes. Just to confirm, is that three thirty this afternoon?",
+      "sampleVi": "Vâng. Để xác nhận, là 3 giờ 30 chiều nay phải không?",
+      "followUp": {
+        "id": "d06-r4f",
+        "question": "Yes. And can we check the report dated the fifth of June?",
+        "questionVi": "Vâng. Chúng ta xem báo cáo ngày 5 tháng 6 nhé?",
+        "hints": [
+          "Đồng ý",
+          "Nhắc lại ngày"
+        ],
+        "sample": "Of course. I'll bring the report dated the fifth of June.",
+        "sampleVi": "Tất nhiên. Tôi sẽ mang báo cáo ngày 5 tháng 6."
+      }
+    },
+    {
+      "id": "d06-r5",
+      "question": "I've printed the single-line diagram. Can we use this one?",
+      "questionVi": "Tôi đã in sơ đồ một sợi. Chúng ta dùng bản này được không?",
+      "hints": [
+        "Kiểm tra bản sửa đổi",
+        "Which revision …?"
+      ],
+      "sample": "Which revision is it? We need to use the latest approved revision.",
+      "sampleVi": "Đây là bản sửa đổi nào? Chúng ta cần dùng bản mới nhất đã được phê duyệt.",
+      "followUp": {
+        "id": "d06-r5f",
+        "question": "It's revision B, but I think there's a newer one.",
+        "questionVi": "Đây là bản B, nhưng tôi nghĩ có bản mới hơn.",
+        "hints": [
+          "Không dùng bản cũ",
+          "Kiểm tra bản mới nhất"
+        ],
+        "sample": "Then we shouldn't use this one. Let's check for the latest approved revision.",
+        "sampleVi": "Vậy chúng ta không nên dùng bản này. Hãy tìm bản mới nhất đã được phê duyệt."
+      }
+    }
+  ],
+  "roleplay": {
+    "title": "Xem sơ đồ một sợi",
+    "situation": "We are looking at a fictional single-line diagram, revision C. An 800 V system connects to transformer T1, rated at 2.5 MVA. T1 steps the voltage up to 33 kV. Circuit breaker Q1 connects T1 to the 33 kV busbar. The frequency is 50 Hz.",
+    "role": "You are John, a friendly British electrical engineer.",
+    "topics": [
+      "the drawing revision",
+      "the transformer rating and voltages",
+      "how the equipment is connected",
+      "meeting times and dates in British English, and confirming them"
+    ]
+  }
+}

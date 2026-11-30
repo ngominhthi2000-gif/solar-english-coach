@@ -1,0 +1,328 @@
+{
+  "day": 10,
+  "title": "Floats and mooring",
+  "titleVi": "Phao và neo",
+  "goal": "Mô tả phao, dây neo, báo vấn đề và trao đổi về an toàn khi làm việc trên mặt nước.",
+  "tip": "Khi người Anh nói “a bit on the tight side”, có thể họ muốn nói là quá căng. Hãy hỏi lại mức cho phép. Không tự chỉnh dây neo: cần so với thiết kế và có người chịu trách nhiệm quyết định.",
+  "phrases": [
+    {
+      "id": "d10-p1",
+      "en": "The mooring line is connected to the anchor.",
+      "vi": "Dây neo được nối với neo."
+    },
+    {
+      "id": "d10-p2",
+      "en": "The water level has dropped.",
+      "vi": "Mực nước đã giảm."
+    },
+    {
+      "id": "d10-p3",
+      "en": "The line looks too tight.",
+      "vi": "Dây trông quá căng.",
+      "note": "“Looks” cho biết đây là nhận xét bằng mắt, chưa phải kết quả đo."
+    },
+    {
+      "id": "d10-p4",
+      "en": "The cable needs enough slack.",
+      "vi": "Cáp cần đủ độ chùng.",
+      "note": "“Slack” là độ chùng của dây hoặc cáp."
+    },
+    {
+      "id": "d10-p5",
+      "en": "There are signs of wear.",
+      "vi": "Có dấu hiệu mài mòn."
+    },
+    {
+      "id": "d10-p6",
+      "en": "Everyone must wear a life jacket.",
+      "vi": "Mọi người phải mặc áo phao."
+    },
+    {
+      "id": "d10-p7",
+      "en": "Nobody should work alone on the water.",
+      "vi": "Không ai được làm việc một mình trên mặt nước."
+    }
+  ],
+  "patterns": [
+    {
+      "pattern": "It looks … / There are signs of …",
+      "vi": "Trông có vẻ… / Có dấu hiệu…",
+      "examples": [
+        {
+          "id": "d10-s1a",
+          "en": "It looks damaged.",
+          "vi": "Trông có vẻ bị hỏng."
+        },
+        {
+          "id": "d10-s1b",
+          "en": "There are signs of corrosion.",
+          "vi": "Có dấu hiệu ăn mòn."
+        }
+      ]
+    },
+    {
+      "pattern": "We need to check whether …",
+      "vi": "Chúng ta cần kiểm tra xem có… không",
+      "examples": [
+        {
+          "id": "d10-s2a",
+          "en": "We need to check whether the line is too tight.",
+          "vi": "Chúng ta cần kiểm tra xem dây có quá căng không."
+        },
+        {
+          "id": "d10-s2b",
+          "en": "We need to check whether the cable has enough slack.",
+          "vi": "Chúng ta cần kiểm tra xem cáp có đủ độ chùng không."
+        }
+      ]
+    },
+    {
+      "pattern": "If …, we should …",
+      "vi": "Nếu…, chúng ta nên…",
+      "examples": [
+        {
+          "id": "d10-s3a",
+          "en": "If the wind gets stronger, we should follow the site safety plan.",
+          "vi": "Nếu gió mạnh hơn, chúng ta nên làm theo kế hoạch an toàn hiện trường."
+        },
+        {
+          "id": "d10-s3b",
+          "en": "If we find any damage, we should report it.",
+          "vi": "Nếu phát hiện hư hỏng, chúng ta nên báo cáo."
+        }
+      ]
+    }
+  ],
+  "dialogue": [
+    {
+      "id": "d10-d01",
+      "speaker": "John",
+      "en": "Morning, Nam. Before we look at the platform, are we ready to go out?",
+      "vi": "Chào buổi sáng, Nam. Trước khi đi xem sàn nổi, chúng ta sẵn sàng chưa?"
+    },
+    {
+      "id": "d10-d02",
+      "speaker": "Nam",
+      "en": "Not yet. Everyone must wear a life jacket, and we need to check the permit and the weather.",
+      "vi": "Chưa. Mọi người phải mặc áo phao. Chúng ta cũng cần kiểm tra giấy phép và thời tiết."
+    },
+    {
+      "id": "d10-d03",
+      "speaker": "John",
+      "en": "Quite right. How did the mooring lines look from the shore?",
+      "vi": "Rất đúng. Nhìn từ bờ, các dây neo thế nào?"
+    },
+    {
+      "id": "d10-d04",
+      "speaker": "Nam",
+      "en": "Line 4 looks different from the others. The water level has dropped since the last inspection.",
+      "vi": "Dây số 4 trông khác các dây còn lại. Mực nước đã giảm kể từ lần kiểm tra trước.",
+      "say": "Line four looks different from the others. The water level has dropped since the last inspection."
+    },
+    {
+      "id": "d10-d05",
+      "speaker": "John",
+      "en": "Yes, I saw it too. It's a bit on the tight side.",
+      "vi": "Vâng, tôi cũng thấy. Dây hơi căng."
+    },
+    {
+      "id": "d10-d06",
+      "speaker": "Nam",
+      "en": "Do you mean it's too tight? Is it within the design limit?",
+      "vi": "Ý anh là dây quá căng phải không? Độ căng có nằm trong giới hạn thiết kế không?"
+    },
+    {
+      "id": "d10-d07",
+      "speaker": "John",
+      "en": "We can't tell just by looking. The mooring team needs to check it.",
+      "vi": "Chỉ nhìn thì chưa thể biết. Nhóm phụ trách neo cần kiểm tra."
+    },
+    {
+      "id": "d10-d08",
+      "speaker": "Nam",
+      "en": "I agree. Should we ask them to adjust the line now?",
+      "vi": "Tôi đồng ý. Chúng ta có nên yêu cầu họ chỉnh dây ngay không?"
+    },
+    {
+      "id": "d10-d09",
+      "speaker": "John",
+      "en": "No, they should compare it with the design first. The responsible engineer will decide what to do.",
+      "vi": "Không, trước hết họ cần so với thiết kế. Kỹ sư phụ trách sẽ quyết định cách xử lý."
+    },
+    {
+      "id": "d10-d10",
+      "speaker": "Nam",
+      "en": "OK. I also want to check whether the power cable has enough slack.",
+      "vi": "Vâng. Tôi cũng muốn kiểm tra xem cáp điện có đủ độ chùng không."
+    },
+    {
+      "id": "d10-d11",
+      "speaker": "John",
+      "en": "Good idea. Let's ask the team to check it from a safe place, and nobody should work alone.",
+      "vi": "Ý hay. Hãy nhờ nhóm kiểm tra từ vị trí an toàn, và không ai được làm việc một mình."
+    },
+    {
+      "id": "d10-d12",
+      "speaker": "Nam",
+      "en": "Understood. I'll report Line 4 now and ask the team about the cable.",
+      "vi": "Tôi hiểu. Tôi sẽ báo về dây số 4 ngay và hỏi nhóm về cáp.",
+      "say": "Understood. I'll report Line four now and ask the team about the cable."
+    }
+  ],
+  "checks": [
+    {
+      "question": "“A bit on the tight side” ở đây nghĩa là gì?",
+      "options": [
+        "Dây hơi lỏng",
+        "Dây hơi căng, có thể là quá căng",
+        "Dây rất tốt"
+      ],
+      "answer": 1,
+      "explain": "Đây là cách nói giảm nhẹ. Vì thế, Nam hỏi lại: “Do you mean it's too tight?”"
+    },
+    {
+      "question": "Mực nước thay đổi thế nào?",
+      "options": [
+        "Đã giảm",
+        "Đã tăng",
+        "Không đổi"
+      ],
+      "answer": 0,
+      "explain": "Nam nói: “The water level has dropped…”"
+    },
+    {
+      "question": "Ai quyết định cách xử lý dây neo?",
+      "options": [
+        "Nam",
+        "Nhà thầu tự quyết định",
+        "Kỹ sư phụ trách"
+      ],
+      "answer": 2,
+      "explain": "John nói: “The responsible engineer will decide what to do.”"
+    }
+  ],
+  "drills": [
+    {
+      "id": "d10-r1",
+      "question": "What does the mooring system do?",
+      "questionVi": "Hệ thống neo có tác dụng gì?",
+      "hints": [
+        "Giữ cụm pin đúng vị trí",
+        "Dây neo nối với neo"
+      ],
+      "sample": "The mooring lines are connected to the anchors. They hold the array in place.",
+      "sampleVi": "Các dây neo được nối với neo. Chúng giữ cụm pin đúng vị trí.",
+      "followUp": {
+        "id": "d10-r1f",
+        "question": "Why do changes in the water level matter?",
+        "questionVi": "Vì sao sự thay đổi mực nước lại quan trọng?",
+        "hints": [
+          "Ảnh hưởng đến độ căng dây neo",
+          "Ảnh hưởng đến độ chùng của cáp"
+        ],
+        "sample": "They can change the tension in the mooring lines and the slack in the cables.",
+        "sampleVi": "Chúng có thể làm thay đổi độ căng của dây neo và độ chùng của cáp."
+      }
+    },
+    {
+      "id": "d10-r2",
+      "question": "Line 4 is a bit on the tight side.",
+      "questionVi": "Dây số 4 hơi căng.",
+      "hints": [
+        "Quá căng phải không?",
+        "Hỏi giới hạn thiết kế"
+      ],
+      "sample": "Do you mean it's too tight? Is it within the design limit?",
+      "sampleVi": "Ý anh/chị là dây quá căng phải không? Độ căng có nằm trong giới hạn thiết kế không?",
+      "questionSay": "Line four is a bit on the tight side.",
+      "followUp": {
+        "id": "d10-r2f",
+        "question": "I'm not sure. Shall we just loosen it?",
+        "questionVi": "Tôi không chắc. Chúng ta cứ nới dây ra nhé?",
+        "hints": [
+          "Không tự chỉnh",
+          "Kỹ sư phụ trách quyết định"
+        ],
+        "sample": "No, we shouldn't adjust it ourselves. The responsible engineer needs to check the design and decide.",
+        "sampleVi": "Không, chúng ta không nên tự chỉnh. Kỹ sư phụ trách cần kiểm tra thiết kế rồi quyết định."
+      }
+    },
+    {
+      "id": "d10-r3",
+      "question": "Are we ready to go out on the water?",
+      "questionVi": "Chúng ta sẵn sàng ra mặt nước chưa?",
+      "hints": [
+        "Áo phao",
+        "Giấy phép và thời tiết"
+      ],
+      "sample": "Not yet. We need life jackets, and we must check the permit and the weather.",
+      "sampleVi": "Chưa. Chúng ta cần áo phao và phải kiểm tra giấy phép, thời tiết.",
+      "followUp": {
+        "id": "d10-r3f",
+        "question": "It's a quick job. Could one person go alone?",
+        "questionVi": "Việc này nhanh thôi. Một người đi được không?",
+        "hints": [
+          "Không",
+          "Không làm việc một mình"
+        ],
+        "sample": "No, I'm sorry. Nobody should work alone on the water.",
+        "sampleVi": "Xin lỗi, không được. Không ai được làm việc một mình trên mặt nước."
+      }
+    },
+    {
+      "id": "d10-r4",
+      "question": "What did you find on the mooring line?",
+      "questionVi": "Anh/chị phát hiện gì ở dây neo?",
+      "hints": [
+        "There are signs of …",
+        "Đã báo cáo"
+      ],
+      "sample": "There are signs of wear. I've reported it to the mooring team.",
+      "sampleVi": "Có dấu hiệu mài mòn. Tôi đã báo cho nhóm phụ trách neo.",
+      "followUp": {
+        "id": "d10-r4f",
+        "question": "How serious is it?",
+        "questionVi": "Mức độ nghiêm trọng thế nào?",
+        "hints": [
+          "Chưa kết luận",
+          "Chờ nhóm kiểm tra"
+        ],
+        "sample": "I can't say yet. The mooring team needs to inspect it first.",
+        "sampleVi": "Tôi chưa thể kết luận. Nhóm phụ trách neo cần kiểm tra trước."
+      }
+    },
+    {
+      "id": "d10-r5",
+      "question": "The wind is getting stronger. Should we finish the inspection first?",
+      "questionVi": "Gió đang mạnh lên. Chúng ta có nên kiểm tra xong trước không?",
+      "hints": [
+        "An toàn trước",
+        "Dừng việc và làm theo kế hoạch an toàn"
+      ],
+      "sample": "No, safety comes first. We should stop and follow the site safety plan.",
+      "sampleVi": "Không, an toàn là trên hết. Chúng ta nên dừng lại và làm theo kế hoạch an toàn hiện trường.",
+      "followUp": {
+        "id": "d10-r5f",
+        "question": "OK. When can we start again?",
+        "questionVi": "Được. Khi nào chúng ta có thể làm lại?",
+        "hints": [
+          "Điều kiện an toàn",
+          "Người phụ trách an toàn xác nhận"
+        ],
+        "sample": "We can start again when the safety supervisor confirms that it's safe.",
+        "sampleVi": "Chúng ta có thể làm lại khi giám sát an toàn xác nhận an toàn."
+      }
+    }
+  ],
+  "roleplay": {
+    "title": "Trao đổi trước khi kiểm tra dây neo",
+    "situation": "We are on the shore of a fictional floating solar project. One mooring line may be too tight, and the water level has dropped. This is language practice only. Do not give instructions for adjusting a mooring line. If I suggest working alone or ignoring safety rules, challenge me politely.",
+    "role": "You are John, a friendly British electrical engineer.",
+    "topics": [
+      "safety before going onto the water",
+      "what I can see on the mooring line",
+      "the British phrase \"a bit on the tight side\", and what it means",
+      "who checks the line and decides what to do"
+    ]
+  }
+}

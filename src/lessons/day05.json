@@ -1,0 +1,323 @@
+{
+  "day": 5,
+  "title": "Just to confirm",
+  "titleVi": "Hỏi lại và xác nhận",
+  "goal": "Nhờ nói lại đúng phần chưa hiểu, nhắc lại để xác nhận và đề nghị gửi bằng văn bản.",
+  "tip": "Người Anh hay nói giảm nhẹ. “That's not ideal” thường nghĩa là có vấn đề. “I'm not entirely convinced” thường nghĩa là chưa đồng ý. Nếu chưa rõ, hãy hỏi “So, what would you like us to do?”",
+  "phrases": [
+    {
+      "id": "d05-p1",
+      "en": "Sorry, I didn't catch the last part.",
+      "vi": "Xin lỗi, tôi chưa nghe kịp phần cuối."
+    },
+    {
+      "id": "d05-p2",
+      "en": "Did you say fifteen or fifty?",
+      "vi": "Anh/chị nói 15 hay 50?"
+    },
+    {
+      "id": "d05-p3",
+      "en": "Let me repeat that back to you.",
+      "vi": "Để tôi nhắc lại cho anh/chị nghe."
+    },
+    {
+      "id": "d05-p4",
+      "en": "Could you spell that for me, please?",
+      "vi": "Anh/chị đánh vần giúp tôi được không?"
+    },
+    {
+      "id": "d05-p5",
+      "en": "Could you send me that in writing, please?",
+      "vi": "Anh/chị gửi bằng văn bản giúp tôi được không?"
+    },
+    {
+      "id": "d05-p6",
+      "en": "So, what would you like us to do?",
+      "vi": "Vậy anh/chị muốn chúng tôi làm gì?"
+    },
+    {
+      "id": "d05-p7",
+      "en": "I want to make sure I've got this right.",
+      "vi": "Tôi muốn chắc chắn là mình hiểu đúng."
+    }
+  ],
+  "patterns": [
+    {
+      "pattern": "Do you mean A or B?",
+      "vi": "Ý anh/chị là A hay B?",
+      "examples": [
+        {
+          "id": "d05-s1a",
+          "en": "Do you mean today or tomorrow?",
+          "vi": "Ý anh/chị là hôm nay hay ngày mai?"
+        },
+        {
+          "id": "d05-s1b",
+          "en": "Do you mean this cable or that one?",
+          "vi": "Ý anh/chị là cáp này hay cáp kia?"
+        }
+      ]
+    },
+    {
+      "pattern": "So, if I understand correctly, …",
+      "vi": "Vậy, nếu tôi hiểu đúng thì…",
+      "examples": [
+        {
+          "id": "d05-s2a",
+          "en": "So, if I understand correctly, the test is tomorrow.",
+          "vi": "Vậy, nếu tôi hiểu đúng thì ngày mai sẽ thử nghiệm."
+        },
+        {
+          "id": "d05-s2b",
+          "en": "So, if I understand correctly, we need a new drawing.",
+          "vi": "Vậy, nếu tôi hiểu đúng thì chúng ta cần bản vẽ mới."
+        }
+      ]
+    },
+    {
+      "pattern": "What do you mean by …?",
+      "vi": "“…” nghĩa là gì trong trường hợp này?",
+      "examples": [
+        {
+          "id": "d05-s3a",
+          "en": "What do you mean by \"not ideal\"?",
+          "vi": "“Not ideal” ở đây nghĩa là gì?"
+        },
+        {
+          "id": "d05-s3b",
+          "en": "What do you mean by \"later\"?",
+          "vi": "“Later” ở đây nghĩa là khi nào?"
+        }
+      ]
+    }
+  ],
+  "dialogue": [
+    {
+      "id": "d05-d01",
+      "speaker": "John",
+      "en": "Nam, I've looked at the cable labels. They're not ideal, to be honest.",
+      "vi": "Nam, tôi đã xem nhãn cáp. Thật lòng mà nói là chưa ổn."
+    },
+    {
+      "id": "d05-d02",
+      "speaker": "Nam",
+      "en": "Sorry, what do you mean by \"not ideal\"? Do they need to be changed?",
+      "vi": "Xin lỗi, “not ideal” ở đây nghĩa là gì? Có cần thay nhãn không?"
+    },
+    {
+      "id": "d05-d03",
+      "speaker": "John",
+      "en": "Yes, I'm afraid so. Fifteen of them don't match the drawing.",
+      "vi": "Rất tiếc là có. 15 nhãn không khớp với bản vẽ."
+    },
+    {
+      "id": "d05-d04",
+      "speaker": "Nam",
+      "en": "Did you say fifteen or fifty?",
+      "vi": "Anh nói 15 hay 50?"
+    },
+    {
+      "id": "d05-d05",
+      "speaker": "John",
+      "en": "Fifteen. One five. They're all in the same cabinet.",
+      "vi": "Mười lăm. Một, năm. Tất cả nằm trong cùng một tủ."
+    },
+    {
+      "id": "d05-d06",
+      "speaker": "Nam",
+      "en": "Thank you. So, what would you like us to do?",
+      "vi": "Cảm ơn anh. Vậy anh muốn chúng tôi làm gì?"
+    },
+    {
+      "id": "d05-d07",
+      "speaker": "John",
+      "en": "Could you ask the contractor to correct them and update the records by Friday?",
+      "vi": "Anh yêu cầu nhà thầu sửa nhãn và cập nhật hồ sơ trước cuối thứ Sáu được không?"
+    },
+    {
+      "id": "d05-d08",
+      "speaker": "Nam",
+      "en": "Let me repeat that back to you. Fifteen labels are wrong. The contractor needs to correct them and update the records by Friday. Is that right?",
+      "vi": "Để tôi nhắc lại. 15 nhãn bị sai. Nhà thầu cần sửa và cập nhật hồ sơ trước cuối thứ Sáu. Đúng không?"
+    },
+    {
+      "id": "d05-d09",
+      "speaker": "John",
+      "en": "Spot on.",
+      "vi": "Chính xác."
+    },
+    {
+      "id": "d05-d10",
+      "speaker": "Nam",
+      "en": "Great. Could you send me the list in writing, please?",
+      "vi": "Tốt. Anh gửi danh sách bằng văn bản giúp tôi được không?"
+    },
+    {
+      "id": "d05-d11",
+      "speaker": "John",
+      "en": "Of course. I'll email it to you by the end of the day.",
+      "vi": "Tất nhiên. Cuối ngày tôi sẽ gửi email cho anh."
+    },
+    {
+      "id": "d05-d12",
+      "speaker": "Nam",
+      "en": "Thank you. I'll wait for your email before I contact the contractor.",
+      "vi": "Cảm ơn anh. Tôi sẽ chờ email rồi mới liên hệ nhà thầu."
+    }
+  ],
+  "checks": [
+    {
+      "question": "“Not ideal” trong đoạn này nghĩa là gì?",
+      "options": [
+        "Rất tốt",
+        "Có vấn đề cần sửa",
+        "Không quan trọng"
+      ],
+      "answer": 1,
+      "explain": "John xác nhận cần thay nhãn. Đây là cách nói giảm nhẹ của người Anh."
+    },
+    {
+      "question": "Có bao nhiêu nhãn bị sai?",
+      "options": [
+        "5",
+        "50",
+        "15"
+      ],
+      "answer": 2,
+      "explain": "John xác nhận: “Fifteen. One five.”"
+    },
+    {
+      "question": "John sẽ gửi danh sách khi nào?",
+      "options": [
+        "Cuối ngày hôm đó",
+        "Thứ Sáu",
+        "Sáng hôm sau"
+      ],
+      "answer": 0,
+      "explain": "John nói: “I'll email it to you by the end of the day.” Thứ Sáu là hạn của nhà thầu."
+    }
+  ],
+  "drills": [
+    {
+      "id": "d05-r1",
+      "question": "There are thirty labels to check.",
+      "questionVi": "Có 30 nhãn cần kiểm tra.",
+      "hints": [
+        "Xác nhận số: 13 hay 30?",
+        "Did you say …?"
+      ],
+      "sample": "Did you say thirteen or thirty?",
+      "sampleVi": "Anh/chị nói 13 hay 30?",
+      "followUp": {
+        "id": "d05-r1f",
+        "question": "Thirty. Three zero. Could you check them by Monday?",
+        "questionVi": "Ba mươi. Ba, không. Anh/chị kiểm tra trước cuối thứ Hai được không?",
+        "hints": [
+          "Nhắc lại số lượng",
+          "Nhắc lại hạn"
+        ],
+        "sample": "So, thirty labels by Monday. Is that right?",
+        "sampleVi": "Vậy là 30 nhãn, trước cuối thứ Hai. Đúng không?"
+      }
+    },
+    {
+      "id": "d05-r2",
+      "question": "To be honest, the cable layout is not ideal.",
+      "questionVi": "Thật lòng mà nói, cách bố trí cáp chưa ổn.",
+      "hints": [
+        "Hỏi rõ nghĩa",
+        "Có cần thay đổi không?"
+      ],
+      "sample": "What do you mean by \"not ideal\"? Does it need to be changed?",
+      "sampleVi": "“Not ideal” ở đây nghĩa là gì? Có cần thay đổi không?",
+      "followUp": {
+        "id": "d05-r2f",
+        "question": "Yes, the cables are too close together here.",
+        "questionVi": "Có, các cáp ở đây quá sát nhau.",
+        "hints": [
+          "Hỏi họ muốn làm gì",
+          "Nhờ chỉ trên bản vẽ"
+        ],
+        "sample": "I see. Could you show me the correct layout on the drawing?",
+        "sampleVi": "Tôi hiểu. Anh/chị chỉ cách bố trí đúng trên bản vẽ được không?"
+      }
+    },
+    {
+      "id": "d05-r3",
+      "question": "We can do the inspection later.",
+      "questionVi": "Chúng ta có thể kiểm tra sau.",
+      "hints": [
+        "“Later” là khi nào?",
+        "Do you mean … or …?"
+      ],
+      "sample": "Do you mean later today or tomorrow?",
+      "sampleVi": "Ý anh/chị là lát nữa trong hôm nay hay ngày mai?",
+      "followUp": {
+        "id": "d05-r3f",
+        "question": "Tomorrow morning, after the safety meeting.",
+        "questionVi": "Sáng mai, sau cuộc họp an toàn.",
+        "hints": [
+          "So, if I understand correctly, …",
+          "Nhắc lại thời gian"
+        ],
+        "sample": "So, if I understand correctly, the inspection is tomorrow, after the safety meeting.",
+        "sampleVi": "Vậy, nếu tôi hiểu đúng thì sẽ kiểm tra vào ngày mai, sau cuộc họp an toàn."
+      }
+    },
+    {
+      "id": "d05-r4",
+      "question": "I'm not entirely convinced by this test result.",
+      "questionVi": "Tôi chưa thật sự tin kết quả thử nghiệm này.",
+      "hints": [
+        "Hiểu là chưa đồng ý",
+        "Hỏi họ muốn làm gì"
+      ],
+      "sample": "I understand. What would you like us to check?",
+      "sampleVi": "Tôi hiểu. Anh/chị muốn chúng tôi kiểm tra điều gì?",
+      "followUp": {
+        "id": "d05-r4f",
+        "question": "I'd like to see the calibration certificate for the test equipment.",
+        "questionVi": "Tôi muốn xem giấy chứng nhận hiệu chuẩn của thiết bị thử nghiệm.",
+        "hints": [
+          "Đồng ý",
+          "Sẽ hỏi nhà thầu"
+        ],
+        "sample": "Of course. I'll ask the contractor for the certificate.",
+        "sampleVi": "Tất nhiên. Tôi sẽ yêu cầu nhà thầu cung cấp giấy chứng nhận."
+      }
+    },
+    {
+      "id": "d05-r5",
+      "question": "You can contact Siobhan about the report.",
+      "questionVi": "Anh/chị có thể liên hệ Siobhan về báo cáo.",
+      "hints": [
+        "Chưa nghe rõ tên",
+        "Nhờ đánh vần"
+      ],
+      "sample": "Sorry, I didn't catch the name. Could you spell it for me, please?",
+      "sampleVi": "Xin lỗi, tôi chưa nghe kịp tên. Anh/chị đánh vần giúp tôi được không?",
+      "followUp": {
+        "id": "d05-r5f",
+        "question": "Of course. I'll email you the name and phone number.",
+        "questionVi": "Tất nhiên. Tôi sẽ gửi tên và số điện thoại qua email.",
+        "hints": [
+          "Cảm ơn",
+          "Sẽ kiểm tra email"
+        ],
+        "sample": "Thank you. That would be very helpful. I'll check my email.",
+        "sampleVi": "Cảm ơn anh/chị. Như vậy rất tiện. Tôi sẽ kiểm tra email."
+      }
+    }
+  ],
+  "roleplay": {
+    "title": "Hỏi lại cho đúng",
+    "situation": "We are checking labels and documents at a fictional project. Use realistic numbers, deadlines and some British understatement, such as \"not ideal\". Do not explain the understatement unless I ask. Sometimes give incomplete information, so I need to ask questions.",
+    "role": "You are John, a friendly British electrical engineer.",
+    "topics": [
+      "a problem with some labels",
+      "similar numbers, such as thirteen and thirty",
+      "an unclear deadline",
+      "asking me to repeat the actions back to you"
+    ]
+  }
+}

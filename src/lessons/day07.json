@@ -1,0 +1,325 @@
+{
+  "day": 7,
+  "title": "The first site meeting",
+  "titleVi": "Ôn tập tuần 1",
+  "goal": "Kết hợp giới thiệu, xã giao, giải thích vai trò, hỏi lại và xác nhận trong một cuộc họp ngắn.",
+  "tip": "Hôm nay chủ yếu để ôn. Ở phần Phản xạ, hãy thử trả lời mà không dịch trong đầu. Nghe lại “Lần đầu tiên” ở các câu cũ trong phần ôn tập để thấy mình tiến bộ.",
+  "phrases": [
+    {
+      "id": "d07-p1",
+      "en": "Thanks for joining us.",
+      "vi": "Cảm ơn anh/chị đã tham gia."
+    },
+    {
+      "id": "d07-p2",
+      "en": "Let's get the ball rolling.",
+      "vi": "Chúng ta bắt đầu thôi.",
+      "note": "Cách nói thân mật khi bắt đầu một việc."
+    },
+    {
+      "id": "d07-p3",
+      "en": "Could I ask a quick question?",
+      "vi": "Tôi hỏi nhanh một câu được không?"
+    },
+    {
+      "id": "d07-p4",
+      "en": "Let me just check that.",
+      "vi": "Để tôi kiểm tra lại."
+    },
+    {
+      "id": "d07-p5",
+      "en": "I'll get back to you by Thursday.",
+      "vi": "Tôi sẽ phản hồi anh/chị trước cuối thứ Năm."
+    },
+    {
+      "id": "d07-p6",
+      "en": "Let's go over the actions.",
+      "vi": "Chúng ta cùng xem lại các việc cần làm."
+    }
+  ],
+  "patterns": [
+    {
+      "pattern": "I'd like to + động từ",
+      "vi": "Tôi muốn… (lịch sự)",
+      "examples": [
+        {
+          "id": "d07-s1a",
+          "en": "I'd like to introduce myself.",
+          "vi": "Tôi muốn tự giới thiệu."
+        },
+        {
+          "id": "d07-s1b",
+          "en": "I'd like to confirm the next steps.",
+          "vi": "Tôi muốn xác nhận các bước tiếp theo."
+        }
+      ]
+    },
+    {
+      "pattern": "I'll … by …",
+      "vi": "Tôi sẽ… trước (thời hạn)",
+      "examples": [
+        {
+          "id": "d07-s2a",
+          "en": "I'll check the drawing by Tuesday.",
+          "vi": "Tôi sẽ kiểm tra bản vẽ trước cuối thứ Ba."
+        },
+        {
+          "id": "d07-s2b",
+          "en": "I'll send the report by five o'clock.",
+          "vi": "Tôi sẽ gửi báo cáo trước 5 giờ."
+        }
+      ]
+    },
+    {
+      "pattern": "Could you …, please?",
+      "vi": "Anh/chị… giúp tôi được không?",
+      "examples": [
+        {
+          "id": "d07-s3a",
+          "en": "Could you send me the latest drawing, please?",
+          "vi": "Anh/chị gửi tôi bản vẽ mới nhất được không?"
+        },
+        {
+          "id": "d07-s3b",
+          "en": "Could you confirm the date, please?",
+          "vi": "Anh/chị xác nhận ngày giúp tôi được không?"
+        }
+      ]
+    }
+  ],
+  "dialogue": [
+    {
+      "id": "d07-d01",
+      "speaker": "John",
+      "en": "Good morning, Nam. Thanks for joining us. Did you have a good weekend?",
+      "vi": "Chào buổi sáng, Nam. Cảm ơn anh đã tham gia. Cuối tuần của anh vui chứ?"
+    },
+    {
+      "id": "d07-d02",
+      "speaker": "Nam",
+      "en": "Yes, thanks. It was nice and quiet. What about you?",
+      "vi": "Vâng, cảm ơn anh. Cuối tuần khá yên tĩnh, dễ chịu. Còn anh?"
+    },
+    {
+      "id": "d07-d03",
+      "speaker": "John",
+      "en": "Very good, thanks. Right, let's get the ball rolling. Could you introduce yourself?",
+      "vi": "Rất vui, cảm ơn anh. Nào, chúng ta bắt đầu thôi. Anh tự giới thiệu được không?"
+    },
+    {
+      "id": "d07-d04",
+      "speaker": "Nam",
+      "en": "Of course. I'm Nam, an electrical engineer with a background in hydropower. My role is to supervise the site work and witness the tests.",
+      "vi": "Vâng. Tôi là Nam, kỹ sư điện có nền tảng về thủy điện. Vai trò của tôi là giám sát hiện trường và chứng kiến thử nghiệm."
+    },
+    {
+      "id": "d07-d05",
+      "speaker": "John",
+      "en": "Thanks, Nam. Now, the cable schedule. I'm not entirely convinced by it.",
+      "vi": "Cảm ơn Nam. Giờ đến bảng danh mục cáp. Tôi thấy chưa thật sự ổn."
+    },
+    {
+      "id": "d07-d06",
+      "speaker": "Nam",
+      "en": "Could I ask a quick question? What would you like us to change?",
+      "vi": "Tôi hỏi nhanh một câu được không? Anh muốn chúng tôi thay đổi điều gì?"
+    },
+    {
+      "id": "d07-d07",
+      "speaker": "John",
+      "en": "Thirteen cables don't match the single-line diagram.",
+      "vi": "13 cáp không khớp với sơ đồ một sợi."
+    },
+    {
+      "id": "d07-d08",
+      "speaker": "Nam",
+      "en": "Just to confirm, is that thirteen or thirty? And which revision are you using?",
+      "vi": "Để xác nhận, là 13 hay 30? Anh đang dùng bản sửa đổi nào?"
+    },
+    {
+      "id": "d07-d09",
+      "speaker": "John",
+      "en": "Thirteen, one three. And it's revision D. Can you approve the changes today?",
+      "vi": "Mười ba, một, ba. Bản sửa đổi D. Hôm nay anh phê duyệt thay đổi được không?"
+    },
+    {
+      "id": "d07-d10",
+      "speaker": "Nam",
+      "en": "I'm not authorised to approve them, but I'll raise it with my manager. I'll get back to you by Thursday.",
+      "vi": "Tôi không có thẩm quyền phê duyệt, nhưng tôi sẽ báo với quản lý. Tôi sẽ phản hồi anh trước cuối thứ Năm."
+    },
+    {
+      "id": "d07-d11",
+      "speaker": "John",
+      "en": "That works for me. Let's go over the actions.",
+      "vi": "Như vậy được. Chúng ta cùng xem lại các việc cần làm."
+    },
+    {
+      "id": "d07-d12",
+      "speaker": "Nam",
+      "en": "You'll send me the list of thirteen cables in writing. I'll speak to my manager and reply by Thursday. Is that right?",
+      "vi": "Anh sẽ gửi tôi danh sách 13 cáp bằng văn bản. Tôi sẽ trao đổi với quản lý và phản hồi trước cuối thứ Năm. Đúng không?"
+    },
+    {
+      "id": "d07-d13",
+      "speaker": "John",
+      "en": "That's right. Thanks, Nam.",
+      "vi": "Đúng rồi. Cảm ơn Nam."
+    }
+  ],
+  "checks": [
+    {
+      "question": "“I'm not entirely convinced” ở đây nghĩa là gì?",
+      "options": [
+        "John thấy có điều chưa ổn",
+        "John hoàn toàn đồng ý",
+        "John không nghe rõ"
+      ],
+      "answer": 0,
+      "explain": "Đây là cách nói giảm nhẹ. Sau đó John nêu vấn đề cụ thể."
+    },
+    {
+      "question": "Có bao nhiêu cáp không khớp?",
+      "options": [
+        "30",
+        "13",
+        "33"
+      ],
+      "answer": 1,
+      "explain": "John xác nhận: “Thirteen, one three.”"
+    },
+    {
+      "question": "Nam sẽ làm gì trước cuối thứ Năm?",
+      "options": [
+        "Phê duyệt thay đổi",
+        "Vẽ lại sơ đồ",
+        "Trao đổi với quản lý và phản hồi"
+      ],
+      "answer": 2,
+      "explain": "Nam không có thẩm quyền phê duyệt nên sẽ trao đổi với quản lý rồi phản hồi."
+    }
+  ],
+  "drills": [
+    {
+      "id": "d07-r1",
+      "question": "Could you introduce yourself to the team?",
+      "questionVi": "Anh/chị tự giới thiệu với nhóm được không?",
+      "hints": [
+        "Tên, nghề, nền tảng",
+        "Vai trò ở dự án"
+      ],
+      "sample": "I'm Nam, an electrical engineer. My role is to supervise the site work and witness the tests.",
+      "sampleVi": "Tôi là Nam, kỹ sư điện. Vai trò của tôi là giám sát hiện trường và chứng kiến thử nghiệm.",
+      "followUp": {
+        "id": "d07-r1f",
+        "question": "How will your hydropower experience help you here?",
+        "questionVi": "Kinh nghiệm thủy điện sẽ giúp gì cho anh/chị ở đây?",
+        "hints": [
+          "Both use …",
+          "Máy biến áp, thiết bị đóng cắt"
+        ],
+        "sample": "Both types of plant use transformers and switchgear, so my experience will be useful.",
+        "sampleVi": "Cả hai loại nhà máy đều dùng máy biến áp và thiết bị đóng cắt, nên kinh nghiệm của tôi sẽ có ích."
+      }
+    },
+    {
+      "id": "d07-r2",
+      "question": "Good morning! How was your weekend?",
+      "questionVi": "Chào buổi sáng! Cuối tuần của anh/chị thế nào?",
+      "hints": [
+        "Trả lời, thêm một ý",
+        "Hỏi lại"
+      ],
+      "sample": "It was good, thanks. I had a quiet weekend at home. What about you?",
+      "sampleVi": "Vui lắm, cảm ơn. Tôi nghỉ ngơi ở nhà. Còn anh/chị?",
+      "followUp": {
+        "id": "d07-r2f",
+        "question": "It was lovely, thanks. Shall we get the ball rolling?",
+        "questionVi": "Rất tuyệt, cảm ơn. Chúng ta bắt đầu chứ?",
+        "hints": [
+          "Đồng ý",
+          "Hỏi nội dung đầu tiên"
+        ],
+        "sample": "Yes, let's start. What's the first item?",
+        "sampleVi": "Vâng, bắt đầu thôi. Nội dung đầu tiên là gì?"
+      }
+    },
+    {
+      "id": "d07-r3",
+      "question": "I'm not entirely convinced by this drawing.",
+      "questionVi": "Tôi thấy bản vẽ này chưa thật sự ổn.",
+      "hints": [
+        "Hiểu là có vấn đề",
+        "Hỏi cần thay đổi gì"
+      ],
+      "sample": "I see. What would you like us to change?",
+      "sampleVi": "Tôi hiểu. Anh/chị muốn chúng tôi thay đổi điều gì?",
+      "followUp": {
+        "id": "d07-r3f",
+        "question": "Fourteen cable numbers are wrong.",
+        "questionVi": "14 số hiệu cáp bị sai.",
+        "hints": [
+          "14 hay 40?",
+          "Xin danh sách bằng văn bản"
+        ],
+        "sample": "Is that fourteen or forty? Could you send me the list in writing, please?",
+        "sampleVi": "Là 14 hay 40? Anh/chị gửi tôi danh sách bằng văn bản được không?"
+      }
+    },
+    {
+      "id": "d07-r4",
+      "question": "Can you approve these changes by two o'clock?",
+      "questionVi": "Anh/chị phê duyệt các thay đổi này trước 2 giờ được không?",
+      "hints": [
+        "Không có thẩm quyền",
+        "Báo với quản lý"
+      ],
+      "sample": "I'm not authorised to approve them, but I'll raise it with my manager today.",
+      "sampleVi": "Tôi không có thẩm quyền phê duyệt, nhưng hôm nay tôi sẽ báo với quản lý.",
+      "followUp": {
+        "id": "d07-r4f",
+        "question": "OK. When can you get back to me?",
+        "questionVi": "Được. Khi nào anh/chị phản hồi được?",
+        "hints": [
+          "I'll get back to you by …",
+          "Nói thời hạn"
+        ],
+        "sample": "I'll get back to you by Thursday.",
+        "sampleVi": "Tôi sẽ phản hồi anh/chị trước cuối thứ Năm."
+      }
+    },
+    {
+      "id": "d07-r5",
+      "question": "The next meeting is at half nine on the second of May.",
+      "questionVi": "Cuộc họp tới lúc 9 giờ 30 ngày 2 tháng 5.",
+      "hints": [
+        "Nhắc lại giờ",
+        "Nhắc lại ngày"
+      ],
+      "sample": "So, that's nine thirty on the second of May. Is that right?",
+      "sampleVi": "Vậy là 9 giờ 30 ngày 2 tháng 5. Đúng không?",
+      "followUp": {
+        "id": "d07-r5f",
+        "question": "Yes, it is. Could you go over the actions for us?",
+        "questionVi": "Đúng vậy. Anh/chị nhắc lại các việc cần làm được không?",
+        "hints": [
+          "You'll …",
+          "I'll …, và nói thời hạn"
+        ],
+        "sample": "You'll send me the list, and I'll reply by Thursday.",
+        "sampleVi": "Anh/chị sẽ gửi tôi danh sách, còn tôi sẽ phản hồi trước cuối thứ Năm."
+      }
+    }
+  ],
+  "roleplay": {
+    "title": "Cuộc họp đầu tiên tại hiện trường",
+    "situation": "This is our first site meeting at a fictional floating solar project. Start with small talk. Then discuss a problem with the cable list. Use one British understatement and one unclear number. Politely ask me to approve a change that I am not authorised to approve.",
+    "role": "You are John, a friendly British electrical engineer.",
+    "topics": [
+      "small talk and introductions",
+      "my role",
+      "a cable list problem and the drawing revision",
+      "the actions, names and deadlines at the end of the meeting"
+    ]
+  }
+}

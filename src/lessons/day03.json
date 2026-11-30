@@ -1,0 +1,325 @@
+{
+  "day": 3,
+  "title": "My role on the project",
+  "titleVi": "Vai trò ở dự án mới",
+  "goal": "Giải thích vai trò giám sát, thử nghiệm, nghiệm thu và nói rõ việc nào bạn không có quyền quyết định.",
+  "tip": "Nếu chưa có quyền quyết định, bạn không cần đồng ý ngay. Hãy nói “I'm not authorised to approve that” và “I'll raise it with my manager”.",
+  "phrases": [
+    {
+      "id": "d03-p1",
+      "en": "I check the work against the approved drawings.",
+      "vi": "Tôi kiểm tra công việc theo bản vẽ đã được phê duyệt."
+    },
+    {
+      "id": "d03-p2",
+      "en": "I witness tests and check the results.",
+      "vi": "Tôi chứng kiến thử nghiệm và kiểm tra kết quả."
+    },
+    {
+      "id": "d03-p3",
+      "en": "We need to meet the acceptance criteria.",
+      "vi": "Chúng ta cần đáp ứng tiêu chí nghiệm thu."
+    },
+    {
+      "id": "d03-p4",
+      "en": "I report any defects.",
+      "vi": "Tôi báo cáo mọi khiếm khuyết."
+    },
+    {
+      "id": "d03-p5",
+      "en": "I'm not authorised to approve that.",
+      "vi": "Tôi không có thẩm quyền phê duyệt việc đó."
+    },
+    {
+      "id": "d03-p6",
+      "en": "I'll raise it with my manager.",
+      "vi": "Tôi sẽ báo việc này với quản lý của tôi.",
+      "note": "“Raise” ở đây nghĩa là nêu vấn đề, không phải nâng lên."
+    },
+    {
+      "id": "d03-p7",
+      "en": "Who needs to sign this off?",
+      "vi": "Ai cần ký duyệt việc này?",
+      "note": "“Sign off” nghĩa là chính thức ký duyệt."
+    }
+  ],
+  "patterns": [
+    {
+      "pattern": "My role is to + động từ",
+      "vi": "Vai trò của tôi là…",
+      "examples": [
+        {
+          "id": "d03-s1a",
+          "en": "My role is to supervise the site work.",
+          "vi": "Vai trò của tôi là giám sát công việc tại hiện trường."
+        },
+        {
+          "id": "d03-s1b",
+          "en": "My role is to witness the tests.",
+          "vi": "Vai trò của tôi là chứng kiến các thử nghiệm."
+        }
+      ]
+    },
+    {
+      "pattern": "I need to … before …",
+      "vi": "Tôi cần… trước khi…",
+      "examples": [
+        {
+          "id": "d03-s2a",
+          "en": "I need to check the drawing before the inspection.",
+          "vi": "Tôi cần xem bản vẽ trước khi kiểm tra."
+        },
+        {
+          "id": "d03-s2b",
+          "en": "I need to see the test report before acceptance.",
+          "vi": "Tôi cần xem báo cáo thử nghiệm trước khi nghiệm thu."
+        }
+      ]
+    },
+    {
+      "pattern": "Who is responsible for + danh từ / V-ing?",
+      "vi": "Ai chịu trách nhiệm về…?",
+      "examples": [
+        {
+          "id": "d03-s3a",
+          "en": "Who is responsible for the test report?",
+          "vi": "Ai chịu trách nhiệm về báo cáo thử nghiệm?"
+        },
+        {
+          "id": "d03-s3b",
+          "en": "Who is responsible for approving the changes?",
+          "vi": "Ai chịu trách nhiệm phê duyệt các thay đổi?"
+        }
+      ]
+    }
+  ],
+  "dialogue": [
+    {
+      "id": "d03-d01",
+      "speaker": "John",
+      "en": "Nam, could you explain your role to me? I'd like to know who does what.",
+      "vi": "Nam, anh giải thích vai trò của anh được không? Tôi muốn biết ai làm việc gì."
+    },
+    {
+      "id": "d03-d02",
+      "speaker": "Nam",
+      "en": "Of course. My role is to supervise the site work and witness the tests.",
+      "vi": "Tất nhiên. Vai trò của tôi là giám sát công việc tại hiện trường và chứng kiến thử nghiệm."
+    },
+    {
+      "id": "d03-d03",
+      "speaker": "John",
+      "en": "And how do you check the contractor's work?",
+      "vi": "Anh kiểm tra công việc của nhà thầu thế nào?"
+    },
+    {
+      "id": "d03-d04",
+      "speaker": "Nam",
+      "en": "I check it against the approved drawings. If I find a defect, I report it.",
+      "vi": "Tôi kiểm tra theo bản vẽ đã được phê duyệt. Nếu thấy khiếm khuyết, tôi sẽ báo cáo."
+    },
+    {
+      "id": "d03-d05",
+      "speaker": "John",
+      "en": "Great. The contractor wants to move a cable route. Can you sign that off today?",
+      "vi": "Tốt. Nhà thầu muốn đổi một tuyến cáp. Hôm nay anh ký duyệt được không?"
+    },
+    {
+      "id": "d03-d06",
+      "speaker": "Nam",
+      "en": "I'm sorry, but I'm not authorised to approve design changes.",
+      "vi": "Xin lỗi, tôi không có thẩm quyền phê duyệt thay đổi thiết kế."
+    },
+    {
+      "id": "d03-d07",
+      "speaker": "John",
+      "en": "Fair enough. What should we do, then?",
+      "vi": "Cũng hợp lý. Vậy chúng ta nên làm gì?"
+    },
+    {
+      "id": "d03-d08",
+      "speaker": "Nam",
+      "en": "Could you send me the request in writing? I'll raise it with my manager.",
+      "vi": "Anh gửi yêu cầu bằng văn bản cho tôi được không? Tôi sẽ báo với quản lý."
+    },
+    {
+      "id": "d03-d09",
+      "speaker": "John",
+      "en": "Will do. Should the contractor carry on with that section for now?",
+      "vi": "Được. Trong lúc chờ, nhà thầu có nên tiếp tục đoạn đó không?"
+    },
+    {
+      "id": "d03-d10",
+      "speaker": "Nam",
+      "en": "No, please. They should wait for formal approval before they change anything.",
+      "vi": "Không. Họ nên chờ phê duyệt chính thức trước khi thay đổi bất cứ điều gì."
+    },
+    {
+      "id": "d03-d11",
+      "speaker": "John",
+      "en": "That makes sense. I'll send you the request this afternoon.",
+      "vi": "Hợp lý. Chiều nay tôi sẽ gửi anh yêu cầu."
+    },
+    {
+      "id": "d03-d12",
+      "speaker": "Nam",
+      "en": "Thank you, John.",
+      "vi": "Cảm ơn anh, John."
+    }
+  ],
+  "checks": [
+    {
+      "question": "Nhà thầu muốn thay đổi điều gì?",
+      "options": [
+        "Máy biến áp",
+        "Ngày thử nghiệm",
+        "Tuyến cáp"
+      ],
+      "answer": 2,
+      "explain": "John nói: “The contractor wants to move a cable route.”"
+    },
+    {
+      "question": "Vì sao Nam không ký duyệt?",
+      "options": [
+        "Nam không có thẩm quyền",
+        "Bản vẽ bị mất",
+        "Nam đang bận họp"
+      ],
+      "answer": 0,
+      "explain": "Nam nói: “I'm not authorised to approve design changes.”"
+    },
+    {
+      "question": "Nhà thầu cần làm gì trước khi thay đổi?",
+      "options": [
+        "Làm ngay rồi báo sau",
+        "Chờ phê duyệt chính thức",
+        "Chỉ cần hỏi John"
+      ],
+      "answer": 1,
+      "explain": "Nam nói: “They should wait for formal approval…”"
+    }
+  ],
+  "drills": [
+    {
+      "id": "d03-r1",
+      "question": "Could you explain your role to me?",
+      "questionVi": "Anh/chị giải thích vai trò của mình được không?",
+      "hints": [
+        "My role is to …",
+        "Giám sát và chứng kiến thử nghiệm"
+      ],
+      "sample": "My role is to supervise the site work and witness the tests.",
+      "sampleVi": "Vai trò của tôi là giám sát công việc tại hiện trường và chứng kiến thử nghiệm.",
+      "followUp": {
+        "id": "d03-r1f",
+        "question": "How will you check the contractor's work?",
+        "questionVi": "Anh/chị sẽ kiểm tra công việc của nhà thầu thế nào?",
+        "hints": [
+          "I'll check it against …",
+          "Bản vẽ đã phê duyệt"
+        ],
+        "sample": "I'll check it against the approved drawings and report any defects.",
+        "sampleVi": "Tôi sẽ kiểm tra theo bản vẽ đã được phê duyệt và báo cáo mọi khiếm khuyết."
+      }
+    },
+    {
+      "id": "d03-r2",
+      "question": "Can you approve this design change today?",
+      "questionVi": "Hôm nay anh/chị phê duyệt thay đổi thiết kế này được không?",
+      "hints": [
+        "Không có thẩm quyền",
+        "Báo với quản lý"
+      ],
+      "sample": "I'm sorry, but I'm not authorised to approve that. I'll raise it with my manager.",
+      "sampleVi": "Xin lỗi, tôi không có thẩm quyền phê duyệt việc đó. Tôi sẽ báo với quản lý.",
+      "followUp": {
+        "id": "d03-r2f",
+        "question": "When do you think you'll have an answer?",
+        "questionVi": "Anh/chị nghĩ khi nào sẽ có câu trả lời?",
+        "hints": [
+          "Chưa chắc chắn",
+          "Sẽ báo lại ngay khi có thể"
+        ],
+        "sample": "I'm not sure yet. I'll let you know as soon as I can.",
+        "sampleVi": "Tôi chưa chắc. Tôi sẽ báo anh/chị ngay khi có thể."
+      }
+    },
+    {
+      "id": "d03-r3",
+      "question": "What do you need before acceptance?",
+      "questionVi": "Trước khi nghiệm thu, anh/chị cần gì?",
+      "hints": [
+        "I need to see …",
+        "Báo cáo và tiêu chí nghiệm thu"
+      ],
+      "sample": "I need to see the test report. The results need to meet the acceptance criteria.",
+      "sampleVi": "Tôi cần xem báo cáo thử nghiệm. Kết quả phải đáp ứng tiêu chí nghiệm thu.",
+      "followUp": {
+        "id": "d03-r3f",
+        "question": "What if one result is outside the limit?",
+        "questionVi": "Nếu một kết quả nằm ngoài giới hạn thì sao?",
+        "hints": [
+          "Không nghiệm thu hạng mục đó",
+          "Báo cáo, tìm nguyên nhân"
+        ],
+        "sample": "We can't accept that item yet. We need to report it and find the cause.",
+        "sampleVi": "Chúng ta chưa thể nghiệm thu hạng mục đó. Chúng ta cần báo cáo và tìm nguyên nhân."
+      }
+    },
+    {
+      "id": "d03-r4",
+      "question": "We need someone to sign off this document.",
+      "questionVi": "Chúng ta cần người ký duyệt tài liệu này.",
+      "hints": [
+        "Hỏi ai chịu trách nhiệm",
+        "Who is responsible for …?"
+      ],
+      "sample": "Who is responsible for signing it off?",
+      "sampleVi": "Ai chịu trách nhiệm ký duyệt tài liệu đó?",
+      "followUp": {
+        "id": "d03-r4f",
+        "question": "I think it's the project manager. Could you check?",
+        "questionVi": "Tôi nghĩ là quản lý dự án. Anh/chị kiểm tra được không?",
+        "hints": [
+          "Đồng ý",
+          "Sẽ xác nhận lại"
+        ],
+        "sample": "Yes, of course. I'll check and let you know.",
+        "sampleVi": "Vâng, tất nhiên. Tôi sẽ kiểm tra và báo lại anh/chị."
+      }
+    },
+    {
+      "id": "d03-r5",
+      "question": "The contractor wants to start before the change is approved.",
+      "questionVi": "Nhà thầu muốn làm trước khi thay đổi được phê duyệt.",
+      "hints": [
+        "Không đồng ý",
+        "Chờ phê duyệt chính thức"
+      ],
+      "sample": "I can't agree to that. They need formal approval before they start.",
+      "sampleVi": "Tôi không thể đồng ý. Họ cần phê duyệt chính thức trước khi bắt đầu.",
+      "followUp": {
+        "id": "d03-r5f",
+        "question": "But it's only a small change.",
+        "questionVi": "Nhưng đó chỉ là thay đổi nhỏ.",
+        "hints": [
+          "I understand, but …",
+          "Vẫn cần phê duyệt"
+        ],
+        "sample": "I understand, but we still need formal approval, even for a small change.",
+        "sampleVi": "Tôi hiểu, nhưng dù là thay đổi nhỏ, chúng ta vẫn cần phê duyệt chính thức."
+      }
+    }
+  ],
+  "roleplay": {
+    "title": "Giải thích vai trò và giới hạn thẩm quyền",
+    "situation": "We are at a fictional floating solar project. You want to know what I do. Later, politely ask me to approve a small design change. I am not authorised to approve it. Do not accept a verbal yes as approval.",
+    "role": "You are John, a friendly British electrical engineer.",
+    "topics": [
+      "my role in supervision, testing and acceptance",
+      "how I check the contractor's work",
+      "a small design change that I cannot approve",
+      "what we should do while we wait for formal approval"
+    ]
+  }
+}

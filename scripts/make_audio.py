@@ -24,16 +24,17 @@ SPEED = 0.95
 
 def collect():
     """Trả về danh sách (id, câu tiếng Anh, giọng đọc)."""
-    clips = [(x["id"], x["en"], GUIDE) for x in json.loads((LESSONS / "rescue.json").read_text("utf-8"))]
+    say = lambda x: x.get("say", x["en"])
+    clips = [(x["id"], say(x), GUIDE) for x in json.loads((LESSONS / "rescue.json").read_text("utf-8"))]
     for path in sorted(LESSONS.glob("day*.json")):
         lesson = json.loads(path.read_text("utf-8"))
-        clips += [(x["id"], x["en"], GUIDE) for x in lesson["phrases"]]
-        clips += [(x["id"], x["en"], GUIDE) for p in lesson["patterns"] for x in p["examples"]]
-        clips += [(x["id"], x["en"], JOHN if x["speaker"] == "John" else NAM) for x in lesson["dialogue"]]
+        clips += [(x["id"], say(x), GUIDE) for x in lesson["phrases"]]
+        clips += [(x["id"], say(x), GUIDE) for p in lesson["patterns"] for x in p["examples"]]
+        clips += [(x["id"], say(x), JOHN if x["speaker"] == "John" else NAM) for x in lesson["dialogue"]]
         for drill in lesson["drills"]:
             for item in (drill, drill["followUp"]):
-                clips.append((item["id"], item["question"], JOHN))
-                clips.append((item["id"] + "-sample", item["sample"], NAM))
+                clips.append((item["id"], item.get("questionSay", item["question"]), JOHN))
+                clips.append((item["id"] + "-sample", item.get("sampleSay", item["sample"]), NAM))
     ids = [c[0] for c in clips]
     duplicates = sorted({i for i in ids if ids.count(i) > 1})
     if duplicates:

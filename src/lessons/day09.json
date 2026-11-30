@@ -1,0 +1,328 @@
+{
+  "day": 9,
+  "title": "Modules and strings",
+  "titleVi": "Tấm pin và chuỗi pin",
+  "goal": "Mô tả tấm pin, chuỗi pin, báo hư hỏng và nhắc về nguy hiểm phía DC.",
+  "tip": "Tấm pin vẫn có thể tạo điện áp nguy hiểm khi có ánh sáng, kể cả khi đã tắt inverter. Không tháo đầu nối DC khi đang mang tải. Chỉ người có thẩm quyền mới thao tác, theo đúng quy trình và giấy phép.",
+  "phrases": [
+    {
+      "id": "d09-p1",
+      "en": "The modules are connected in series to form a string.",
+      "vi": "Các tấm pin được nối tiếp để tạo thành một chuỗi."
+    },
+    {
+      "id": "d09-p2",
+      "en": "The strings are connected in parallel.",
+      "vi": "Các chuỗi được nối song song."
+    },
+    {
+      "id": "d09-p3",
+      "en": "Check the polarity before connection.",
+      "vi": "Kiểm tra cực tính trước khi đấu nối."
+    },
+    {
+      "id": "d09-p4",
+      "en": "The glass is cracked.",
+      "vi": "Mặt kính bị nứt."
+    },
+    {
+      "id": "d09-p5",
+      "en": "The label doesn't match the drawing.",
+      "vi": "Nhãn không khớp với bản vẽ."
+    },
+    {
+      "id": "d09-p6",
+      "en": "Please keep clear of the damaged module.",
+      "vi": "Vui lòng tránh xa tấm pin bị hỏng."
+    },
+    {
+      "id": "d09-p7",
+      "en": "Never disconnect DC connectors under load.",
+      "vi": "Không bao giờ tháo đầu nối DC khi đang mang tải.",
+      "note": "“Under load” nghĩa là đang có dòng điện tải."
+    }
+  ],
+  "patterns": [
+    {
+      "pattern": "When A goes up / down, B goes up / down",
+      "vi": "Khi A tăng / giảm thì B tăng / giảm",
+      "examples": [
+        {
+          "id": "d09-s1a",
+          "en": "When the temperature goes down, the string voltage goes up.",
+          "vi": "Khi nhiệt độ giảm, điện áp chuỗi tăng."
+        },
+        {
+          "id": "d09-s1b",
+          "en": "When the light gets stronger, the current goes up.",
+          "vi": "Khi ánh sáng mạnh hơn, dòng điện tăng."
+        }
+      ]
+    },
+    {
+      "pattern": "I've found …",
+      "vi": "Tôi đã phát hiện…",
+      "examples": [
+        {
+          "id": "d09-s2a",
+          "en": "I've found a cracked module.",
+          "vi": "Tôi đã phát hiện một tấm pin bị nứt."
+        },
+        {
+          "id": "d09-s2b",
+          "en": "I've found a damaged connector.",
+          "vi": "Tôi đã phát hiện một đầu nối bị hỏng."
+        }
+      ]
+    },
+    {
+      "pattern": "… must be … before …",
+      "vi": "… phải được… trước khi…",
+      "examples": [
+        {
+          "id": "d09-s3a",
+          "en": "The polarity must be checked before connection.",
+          "vi": "Cực tính phải được kiểm tra trước khi đấu nối."
+        },
+        {
+          "id": "d09-s3b",
+          "en": "The damaged module must be reported before work continues.",
+          "vi": "Tấm pin bị hỏng phải được báo cáo trước khi tiếp tục công việc."
+        }
+      ]
+    }
+  ],
+  "dialogue": [
+    {
+      "id": "d09-d01",
+      "speaker": "John",
+      "en": "Nam, how is the inspection going? Have you found anything on String 12?",
+      "vi": "Nam, việc kiểm tra thế nào rồi? Anh có phát hiện gì ở chuỗi số 12 không?",
+      "say": "Nam, how is the inspection going? Have you found anything on String twelve?"
+    },
+    {
+      "id": "d09-d02",
+      "speaker": "Nam",
+      "en": "Yes, I've found a cracked module. The glass is broken in one corner.",
+      "vi": "Có, tôi phát hiện một tấm pin bị nứt. Mặt kính bị vỡ ở một góc."
+    },
+    {
+      "id": "d09-d03",
+      "speaker": "John",
+      "en": "That's not good. Is anyone working nearby?",
+      "vi": "Không ổn rồi. Có ai đang làm việc gần đó không?"
+    },
+    {
+      "id": "d09-d04",
+      "speaker": "Nam",
+      "en": "No. I've asked everyone to keep clear, and I've reported it to the safety supervisor.",
+      "vi": "Không. Tôi đã yêu cầu mọi người tránh xa và đã báo giám sát an toàn."
+    },
+    {
+      "id": "d09-d05",
+      "speaker": "John",
+      "en": "Good. The inverter is off. Can the contractor unplug the module now?",
+      "vi": "Tốt. Inverter đã tắt. Giờ nhà thầu rút đầu nối tấm pin được chưa?"
+    },
+    {
+      "id": "d09-d06",
+      "speaker": "Nam",
+      "en": "No, not yet. The modules can still produce a dangerous voltage in daylight.",
+      "vi": "Chưa được. Khi có ánh sáng, các tấm pin vẫn có thể tạo ra điện áp nguy hiểm."
+    },
+    {
+      "id": "d09-d07",
+      "speaker": "John",
+      "en": "You're right. What needs to happen first?",
+      "vi": "Anh nói đúng. Trước hết cần làm gì?"
+    },
+    {
+      "id": "d09-d08",
+      "speaker": "Nam",
+      "en": "An authorised person must follow the approved isolation procedure and confirm it's safe. We also need the correct permit.",
+      "vi": "Người có thẩm quyền phải thực hiện quy trình cô lập đã được phê duyệt và xác nhận an toàn. Chúng ta cũng cần đúng giấy phép."
+    },
+    {
+      "id": "d09-d09",
+      "speaker": "John",
+      "en": "Good. Did you find anything else?",
+      "vi": "Tốt. Anh còn phát hiện gì nữa không?"
+    },
+    {
+      "id": "d09-d10",
+      "speaker": "Nam",
+      "en": "Yes. One label says String 21, but the drawing says String 12.",
+      "vi": "Có. Một nhãn ghi chuỗi số 21, nhưng bản vẽ ghi chuỗi số 12.",
+      "say": "Yes. One label says String twenty-one, but the drawing says String twelve."
+    },
+    {
+      "id": "d09-d11",
+      "speaker": "John",
+      "en": "Well spotted. Better safe than sorry.",
+      "vi": "Anh tinh mắt lắm. Cẩn thận vẫn hơn."
+    },
+    {
+      "id": "d09-d12",
+      "speaker": "Nam",
+      "en": "I'll add both problems to the report, with photos.",
+      "vi": "Tôi sẽ đưa cả hai vấn đề vào báo cáo, kèm ảnh."
+    }
+  ],
+  "checks": [
+    {
+      "question": "Nam phát hiện hư hỏng gì ở chuỗi số 12?",
+      "options": [
+        "Cáp bị đứt",
+        "Một tấm pin bị nứt",
+        "Phao bị hỏng"
+      ],
+      "answer": 1,
+      "explain": "Nam nói: “I've found a cracked module.”"
+    },
+    {
+      "question": "Vì sao chưa được rút đầu nối, dù inverter đã tắt?",
+      "options": [
+        "Vì đang chờ ảnh",
+        "Vì nhãn bị mất",
+        "Vì tấm pin vẫn có thể tạo điện áp nguy hiểm"
+      ],
+      "answer": 2,
+      "explain": "Nam nói: “The modules can still produce a dangerous voltage in daylight.”"
+    },
+    {
+      "question": "Trên nhãn ghi chuỗi số mấy?",
+      "options": [
+        "21",
+        "12",
+        "20"
+      ],
+      "answer": 0,
+      "explain": "Nhãn ghi 21 (“twenty-one”), còn bản vẽ ghi 12 (“twelve”)."
+    }
+  ],
+  "drills": [
+    {
+      "id": "d09-r1",
+      "question": "How are the modules connected to form a string?",
+      "questionVi": "Các tấm pin được nối thế nào để tạo thành chuỗi?",
+      "hints": [
+        "Nối tiếp",
+        "… in series"
+      ],
+      "sample": "The modules are connected in series to form a string.",
+      "sampleVi": "Các tấm pin được nối tiếp để tạo thành một chuỗi.",
+      "followUp": {
+        "id": "d09-r1f",
+        "question": "And what happens to the voltage in series?",
+        "questionVi": "Khi nối tiếp, điện áp thay đổi thế nào?",
+        "hints": [
+          "Điện áp cộng lại",
+          "The voltages add up"
+        ],
+        "sample": "The module voltages add up to give the string voltage.",
+        "sampleVi": "Điện áp của các tấm pin cộng lại thành điện áp chuỗi."
+      }
+    },
+    {
+      "id": "d09-r2",
+      "question": "The inverter is off, so the DC side is safe, isn't it?",
+      "questionVi": "Inverter đã tắt, vậy phía DC an toàn rồi phải không?",
+      "hints": [
+        "Không",
+        "Vẫn có thể có điện áp nguy hiểm"
+      ],
+      "sample": "No, it may not be safe. The modules can still produce a dangerous voltage in daylight.",
+      "sampleVi": "Không, có thể chưa an toàn. Khi có ánh sáng, tấm pin vẫn có thể tạo ra điện áp nguy hiểm.",
+      "followUp": {
+        "id": "d09-r2f",
+        "question": "So, what needs to happen before work starts?",
+        "questionVi": "Vậy trước khi làm việc cần làm gì?",
+        "hints": [
+          "Người có thẩm quyền",
+          "Cô lập, xác nhận an toàn, giấy phép"
+        ],
+        "sample": "An authorised person must follow the isolation procedure and confirm it's safe. We also need the correct permit.",
+        "sampleVi": "Người có thẩm quyền phải thực hiện quy trình cô lập và xác nhận an toàn. Chúng ta cũng cần đúng giấy phép."
+      }
+    },
+    {
+      "id": "d09-r3",
+      "question": "What did you find during the inspection?",
+      "questionVi": "Anh/chị phát hiện gì khi kiểm tra?",
+      "hints": [
+        "I've found …",
+        "Nói rõ vị trí"
+      ],
+      "sample": "I've found a cracked module on String 12. I've reported it.",
+      "sampleVi": "Tôi phát hiện một tấm pin bị nứt ở chuỗi số 12. Tôi đã báo cáo.",
+      "sampleSay": "I've found a cracked module on String twelve. I've reported it.",
+      "followUp": {
+        "id": "d09-r3f",
+        "question": "Is it OK to keep working next to it?",
+        "questionVi": "Có thể tiếp tục làm việc ngay cạnh đó không?",
+        "hints": [
+          "Không",
+          "Tránh xa, chờ giám sát an toàn"
+        ],
+        "sample": "No. Please keep clear, and wait for instructions from the safety supervisor.",
+        "sampleVi": "Không. Vui lòng tránh xa và chờ hướng dẫn của giám sát an toàn."
+      }
+    },
+    {
+      "id": "d09-r4",
+      "question": "This label says String 13, but the drawing says String 30.",
+      "questionVi": "Nhãn này ghi chuỗi số 13, nhưng bản vẽ ghi chuỗi số 30.",
+      "hints": [
+        "Nhãn không khớp",
+        "Kiểm tra bản vẽ mới nhất"
+      ],
+      "sample": "The label doesn't match. Let's check the latest approved drawing.",
+      "sampleVi": "Nhãn không khớp. Chúng ta hãy xem bản vẽ mới nhất đã được phê duyệt.",
+      "questionSay": "This label says String thirteen, but the drawing says String thirty.",
+      "followUp": {
+        "id": "d09-r4f",
+        "question": "I've checked it. The label is wrong.",
+        "questionVi": "Tôi đã kiểm tra. Nhãn bị sai.",
+        "hints": [
+          "Báo cáo khiếm khuyết",
+          "Yêu cầu nhà thầu sửa"
+        ],
+        "sample": "OK. I'll report the defect and ask the contractor to correct the label.",
+        "sampleVi": "Vâng. Tôi sẽ báo cáo khiếm khuyết và yêu cầu nhà thầu sửa nhãn."
+      }
+    },
+    {
+      "id": "d09-r5",
+      "question": "What happens to the string voltage when it's cold?",
+      "questionVi": "Khi trời lạnh, điện áp chuỗi thay đổi thế nào?",
+      "hints": [
+        "When the temperature goes down, …",
+        "Điện áp tăng"
+      ],
+      "sample": "When the temperature goes down, the string voltage goes up.",
+      "sampleVi": "Khi nhiệt độ giảm, điện áp chuỗi tăng.",
+      "followUp": {
+        "id": "d09-r5f",
+        "question": "Why is that important for the design?",
+        "questionVi": "Vì sao điều đó quan trọng với thiết kế?",
+        "hints": [
+          "Điện áp cao nhất",
+          "Không vượt giới hạn thiết bị"
+        ],
+        "sample": "The highest string voltage must stay within the equipment limits.",
+        "sampleVi": "Điện áp chuỗi cao nhất phải nằm trong giới hạn của thiết bị."
+      }
+    }
+  ],
+  "roleplay": {
+    "title": "Kiểm tra chuỗi pin",
+    "situation": "We are discussing a visual inspection at a fictional project. I have found a cracked module on String 12 and a wrong label. The inverter is off, but the DC side may still be dangerous. This is language practice only. Do not give step-by-step electrical work instructions. If I suggest unsafe work, challenge me politely.",
+    "role": "You are John, a friendly British electrical engineer.",
+    "topics": [
+      "what I found and where",
+      "why the DC side may still be dangerous",
+      "who must confirm that it is safe",
+      "what to include in the report"
+    ]
+  }
+}

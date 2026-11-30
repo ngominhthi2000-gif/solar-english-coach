@@ -1,0 +1,324 @@
+{
+  "day": 8,
+  "title": "How the system works",
+  "titleVi": "Tổng quan điện mặt trời nổi",
+  "goal": "Mô tả hệ thống từ tấm pin đến điểm đấu nối lưới và nêu một số lợi ích, khó khăn.",
+  "tip": "Mỗi dự án có thể bố trí thiết bị khác nhau. Ví dụ, inverter có thể đặt trên bờ hoặc trên mặt nước. Hãy dùng “It depends on the design” khi chưa xem thiết kế.",
+  "phrases": [
+    {
+      "id": "d08-p1",
+      "en": "The solar modules generate DC power.",
+      "vi": "Các tấm pin tạo ra điện một chiều.",
+      "note": "Người Anh trong nghề thường nói “module” hoặc “panel”."
+    },
+    {
+      "id": "d08-p2",
+      "en": "The inverters convert DC to AC.",
+      "vi": "Inverter biến đổi điện một chiều thành điện xoay chiều."
+    },
+    {
+      "id": "d08-p3",
+      "en": "The floats support the modules on the water.",
+      "vi": "Các phao nâng đỡ tấm pin trên mặt nước."
+    },
+    {
+      "id": "d08-p4",
+      "en": "The mooring system holds the floating array in place.",
+      "vi": "Hệ thống neo giữ cụm pin nổi đúng vị trí."
+    },
+    {
+      "id": "d08-p5",
+      "en": "The transformer steps up the voltage.",
+      "vi": "Máy biến áp nâng điện áp."
+    },
+    {
+      "id": "d08-p6",
+      "en": "The power is exported to the grid.",
+      "vi": "Điện được phát lên lưới."
+    },
+    {
+      "id": "d08-p7",
+      "en": "It depends on the design.",
+      "vi": "Điều đó tùy vào thiết kế."
+    }
+  ],
+  "patterns": [
+    {
+      "pattern": "A is made up of B",
+      "vi": "A gồm có B",
+      "examples": [
+        {
+          "id": "d08-s1a",
+          "en": "The system is made up of several main parts.",
+          "vi": "Hệ thống gồm một số phần chính."
+        },
+        {
+          "id": "d08-s1b",
+          "en": "The floating array is made up of modules and floats.",
+          "vi": "Cụm pin nổi gồm các tấm pin và phao."
+        }
+      ]
+    },
+    {
+      "pattern": "One advantage / challenge is …",
+      "vi": "Một ưu điểm / khó khăn là…",
+      "examples": [
+        {
+          "id": "d08-s2a",
+          "en": "One advantage is that the modules don't use much land.",
+          "vi": "Một ưu điểm là các tấm pin không chiếm nhiều đất."
+        },
+        {
+          "id": "d08-s2b",
+          "en": "One challenge is access for maintenance.",
+          "vi": "Một khó khăn là việc tiếp cận để bảo trì."
+        }
+      ]
+    },
+    {
+      "pattern": "… is used to + động từ",
+      "vi": "… được dùng để…",
+      "examples": [
+        {
+          "id": "d08-s3a",
+          "en": "An inverter is used to convert DC to AC.",
+          "vi": "Inverter được dùng để biến đổi DC thành AC."
+        },
+        {
+          "id": "d08-s3b",
+          "en": "Mooring lines are used to hold the array in place.",
+          "vi": "Dây neo được dùng để giữ cụm pin đúng vị trí."
+        }
+      ]
+    }
+  ],
+  "dialogue": [
+    {
+      "id": "d08-d01",
+      "speaker": "John",
+      "en": "Nam, a visitor is coming tomorrow. Could you explain the system in a nutshell?",
+      "vi": "Nam, ngày mai có khách đến. Anh giải thích ngắn gọn về hệ thống được không?"
+    },
+    {
+      "id": "d08-d02",
+      "speaker": "Nam",
+      "en": "Does \"in a nutshell\" mean \"in a few words\"?",
+      "vi": "“In a nutshell” nghĩa là “nói ngắn gọn” phải không?"
+    },
+    {
+      "id": "d08-d03",
+      "speaker": "John",
+      "en": "Yes, that's it. Start with the solar modules.",
+      "vi": "Đúng vậy. Anh bắt đầu từ các tấm pin nhé."
+    },
+    {
+      "id": "d08-d04",
+      "speaker": "Nam",
+      "en": "OK. The solar modules generate DC power. Floats support the modules, and a mooring system holds the array in place.",
+      "vi": "Vâng. Các tấm pin tạo ra điện DC. Phao nâng đỡ tấm pin, còn hệ thống neo giữ cụm pin đúng vị trí."
+    },
+    {
+      "id": "d08-d05",
+      "speaker": "John",
+      "en": "Very good. What happens to the DC power?",
+      "vi": "Rất tốt. Điện DC sẽ được xử lý thế nào?"
+    },
+    {
+      "id": "d08-d06",
+      "speaker": "Nam",
+      "en": "The inverters convert it to AC. Then, the transformer steps up the voltage, and the power is exported to the grid.",
+      "vi": "Inverter biến đổi thành điện AC. Sau đó, máy biến áp nâng điện áp và điện được phát lên lưới."
+    },
+    {
+      "id": "d08-d07",
+      "speaker": "John",
+      "en": "Are the inverters always on the shore?",
+      "vi": "Inverter có luôn đặt trên bờ không?"
+    },
+    {
+      "id": "d08-d08",
+      "speaker": "Nam",
+      "en": "No, not always. It depends on the design. They can be on the shore or on floating platforms.",
+      "vi": "Không phải lúc nào cũng vậy. Tùy vào thiết kế. Chúng có thể đặt trên bờ hoặc trên sàn nổi."
+    },
+    {
+      "id": "d08-d09",
+      "speaker": "John",
+      "en": "Exactly. And what are the main advantages?",
+      "vi": "Chính xác. Những ưu điểm chính là gì?"
+    },
+    {
+      "id": "d08-d10",
+      "speaker": "Nam",
+      "en": "One advantage is that the modules don't use much land. The water may also help to keep them cooler.",
+      "vi": "Một ưu điểm là các tấm pin không chiếm nhiều đất. Nước cũng có thể giúp chúng mát hơn."
+    },
+    {
+      "id": "d08-d11",
+      "speaker": "John",
+      "en": "And the challenges?",
+      "vi": "Còn khó khăn?"
+    },
+    {
+      "id": "d08-d12",
+      "speaker": "Nam",
+      "en": "One challenge is access for maintenance. We also need to consider wind, waves and changes in the water level.",
+      "vi": "Một khó khăn là việc tiếp cận để bảo trì. Chúng ta cũng cần tính đến gió, sóng và sự thay đổi mực nước."
+    }
+  ],
+  "checks": [
+    {
+      "question": "Thiết bị nào biến đổi điện DC thành AC?",
+      "options": [
+        "Inverter",
+        "Máy biến áp",
+        "Phao"
+      ],
+      "answer": 0,
+      "explain": "Nam nói: “The inverters convert it to AC.”"
+    },
+    {
+      "question": "Theo Nam, inverter được đặt ở đâu?",
+      "options": [
+        "Luôn ở trên bờ",
+        "Luôn ở trên mặt nước",
+        "Tùy vào thiết kế"
+      ],
+      "answer": 2,
+      "explain": "Nam nói: “It depends on the design.”"
+    },
+    {
+      "question": "Nam nêu khó khăn nào?",
+      "options": [
+        "Chiếm nhiều đất",
+        "Việc tiếp cận để bảo trì",
+        "Không thể nối lưới"
+      ],
+      "answer": 1,
+      "explain": "Nam nói: “One challenge is access for maintenance.”"
+    }
+  ],
+  "drills": [
+    {
+      "id": "d08-r1",
+      "question": "Could you explain floating solar in a nutshell?",
+      "questionVi": "Anh/chị giải thích ngắn gọn về điện mặt trời nổi được không?",
+      "hints": [
+        "Tấm pin nằm trên phao",
+        "Tạo ra điện DC"
+      ],
+      "sample": "Solar modules sit on floats on the water and generate DC power.",
+      "sampleVi": "Các tấm pin đặt trên phao ở mặt nước và tạo ra điện DC.",
+      "followUp": {
+        "id": "d08-r1f",
+        "question": "So, how does the power get to the grid?",
+        "questionVi": "Vậy điện được đưa lên lưới thế nào?",
+        "hints": [
+          "Inverter",
+          "Máy biến áp nâng điện áp"
+        ],
+        "sample": "Inverters convert it to AC. Then, a transformer steps up the voltage for the grid.",
+        "sampleVi": "Inverter biến đổi thành điện AC. Sau đó, máy biến áp nâng điện áp để đưa lên lưới."
+      }
+    },
+    {
+      "id": "d08-r2",
+      "question": "What stops the floating array from moving away?",
+      "questionVi": "Điều gì giữ cho cụm pin nổi không trôi đi?",
+      "hints": [
+        "Hệ thống neo",
+        "… holds the array in place"
+      ],
+      "sample": "The mooring system holds the array in place.",
+      "sampleVi": "Hệ thống neo giữ cụm pin đúng vị trí.",
+      "followUp": {
+        "id": "d08-r2f",
+        "question": "What does the mooring design need to consider?",
+        "questionVi": "Thiết kế neo cần tính đến những gì?",
+        "hints": [
+          "Gió, sóng",
+          "Mực nước thay đổi"
+        ],
+        "sample": "It needs to consider wind, waves, currents and changes in the water level.",
+        "sampleVi": "Thiết kế cần tính đến gió, sóng, dòng chảy và sự thay đổi mực nước."
+      }
+    },
+    {
+      "id": "d08-r3",
+      "question": "What are the advantages of floating solar?",
+      "questionVi": "Điện mặt trời nổi có những ưu điểm gì?",
+      "hints": [
+        "One advantage is …",
+        "Ít dùng đất"
+      ],
+      "sample": "One advantage is that it doesn't use much land.",
+      "sampleVi": "Một ưu điểm là không chiếm nhiều đất.",
+      "followUp": {
+        "id": "d08-r3f",
+        "question": "Does the water really keep the modules cool?",
+        "questionVi": "Nước có thật sự làm mát các tấm pin không?",
+        "hints": [
+          "Có thể giúp",
+          "Tùy thiết kế và địa điểm"
+        ],
+        "sample": "It may help, but the effect depends on the design and the site.",
+        "sampleVi": "Nước có thể giúp, nhưng hiệu quả tùy vào thiết kế và địa điểm."
+      }
+    },
+    {
+      "id": "d08-r4",
+      "question": "Where will the inverters be?",
+      "questionVi": "Inverter sẽ được đặt ở đâu?",
+      "hints": [
+        "Chưa chắc thì đừng đoán",
+        "Kiểm tra bản vẽ"
+      ],
+      "sample": "It depends on the design. I need to check the approved drawing.",
+      "sampleVi": "Điều đó tùy vào thiết kế. Tôi cần xem bản vẽ đã được phê duyệt.",
+      "followUp": {
+        "id": "d08-r4f",
+        "question": "OK. Could you let me know when you've checked?",
+        "questionVi": "Được. Kiểm tra xong, anh/chị báo tôi nhé?",
+        "hints": [
+          "Đồng ý",
+          "Nói thời hạn"
+        ],
+        "sample": "Of course. I'll check the drawing and let you know by tomorrow.",
+        "sampleVi": "Tất nhiên. Tôi sẽ xem bản vẽ và báo anh/chị trước cuối ngày mai."
+      }
+    },
+    {
+      "id": "d08-r5",
+      "question": "What makes maintenance difficult on the water?",
+      "questionVi": "Điều gì khiến việc bảo trì trên mặt nước khó khăn?",
+      "hints": [
+        "Việc tiếp cận",
+        "Thời tiết, an toàn"
+      ],
+      "sample": "Access can be difficult, and bad weather can make the work unsafe.",
+      "sampleVi": "Việc tiếp cận có thể khó khăn, còn thời tiết xấu có thể khiến công việc không an toàn.",
+      "followUp": {
+        "id": "d08-r5f",
+        "question": "What should we do if the weather gets worse?",
+        "questionVi": "Nếu thời tiết xấu đi, chúng ta nên làm gì?",
+        "hints": [
+          "Theo quy định an toàn",
+          "Dừng việc nếu không an toàn"
+        ],
+        "sample": "We should follow the site safety rules and stop work if it isn't safe.",
+        "sampleVi": "Chúng ta nên tuân theo quy định an toàn hiện trường và dừng việc nếu không an toàn."
+      }
+    }
+  ],
+  "roleplay": {
+    "title": "Giải thích hệ thống cho khách",
+    "situation": "You are helping me practise for a visitor to a fictional floating solar project. Ask about the general system only. There are no real project data.",
+    "role": "You are John, a friendly British electrical engineer.",
+    "topics": [
+      "the path from the solar modules to the grid",
+      "floats and mooring",
+      "where inverters can be installed",
+      "advantages and challenges"
+    ]
+  }
+}

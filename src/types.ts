@@ -1,8 +1,9 @@
-export interface Line { id: string; en: string; vi: string; note?: string }
+// Các trường "say" là cách đọc đầy đủ của số và ký hiệu, chỉ dùng khi tạo audio.
+export interface Line { id: string; en: string; vi: string; note?: string; say?: string }
 export interface Pattern { pattern: string; vi: string; examples: Line[] }
 export interface DialogueLine extends Line { speaker: 'John' | 'Nam' }
 export interface Check { question: string; options: string[]; answer: number; explain: string }
-export interface Prompt { id: string; question: string; questionVi: string; hints: string[]; sample: string; sampleVi: string }
+export interface Prompt { id: string; question: string; questionVi: string; hints: string[]; sample: string; sampleVi: string; questionSay?: string; sampleSay?: string }
 export interface Drill extends Prompt { followUp: Prompt }
 export interface Lesson {
   day: number

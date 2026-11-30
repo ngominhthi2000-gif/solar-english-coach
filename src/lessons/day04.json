@@ -1,0 +1,327 @@
+{
+  "day": 4,
+  "title": "Small talk with John",
+  "titleVi": "Trò chuyện xã giao",
+  "goal": "Bắt chuyện, trả lời tự nhiên và hỏi lại để duy trì cuộc trò chuyện vài phút.",
+  "tip": "Hãy trả lời theo công thức: trả lời + thêm một ý + hỏi lại. Nên nói về thời tiết, đồ ăn, cuối tuần, thể thao. Tránh hỏi về lương, tuổi, hôn nhân hay chính trị khi chưa thân.",
+  "phrases": [
+    {
+      "id": "d04-p1",
+      "en": "How are you getting on?",
+      "vi": "Dạo này anh/chị thế nào?",
+      "note": "Cũng dùng để hỏi công việc có tiến triển tốt không."
+    },
+    {
+      "id": "d04-p2",
+      "en": "I'm settling in well, thanks.",
+      "vi": "Tôi đang quen dần, cảm ơn anh/chị."
+    },
+    {
+      "id": "d04-p3",
+      "en": "Did you have a good weekend?",
+      "vi": "Cuối tuần của anh/chị vui chứ?"
+    },
+    {
+      "id": "d04-p4",
+      "en": "Nothing special. I just had a quiet weekend.",
+      "vi": "Không có gì đặc biệt. Tôi chỉ nghỉ ngơi cuối tuần."
+    },
+    {
+      "id": "d04-p5",
+      "en": "It's very humid today, isn't it?",
+      "vi": "Hôm nay trời ẩm quá nhỉ?",
+      "note": "Câu hỏi đuôi “isn't it?” giúp mở đầu câu chuyện tự nhiên."
+    },
+    {
+      "id": "d04-p6",
+      "en": "Do you fancy a coffee?",
+      "vi": "Anh/chị muốn uống cà phê không?",
+      "note": "“Do you fancy…?” là cách mời thân mật của người Anh."
+    },
+    {
+      "id": "d04-p7",
+      "en": "I'd better get back to work.",
+      "vi": "Tôi nên quay lại làm việc.",
+      "note": "Dùng để kết thúc câu chuyện lịch sự."
+    }
+  ],
+  "patterns": [
+    {
+      "pattern": "How do you find + danh từ?",
+      "vi": "Anh/chị thấy… thế nào?",
+      "examples": [
+        {
+          "id": "d04-s1a",
+          "en": "How do you find the food here?",
+          "vi": "Anh/chị thấy đồ ăn ở đây thế nào?"
+        },
+        {
+          "id": "d04-s1b",
+          "en": "How do you find the weather here?",
+          "vi": "Anh/chị thấy thời tiết ở đây thế nào?"
+        }
+      ]
+    },
+    {
+      "pattern": "Have you tried / been to … yet?",
+      "vi": "Anh/chị đã thử / đến… chưa?",
+      "examples": [
+        {
+          "id": "d04-s2a",
+          "en": "Have you tried Vietnamese coffee yet?",
+          "vi": "Anh/chị đã thử cà phê Việt Nam chưa?"
+        },
+        {
+          "id": "d04-s2b",
+          "en": "Have you been to the beach yet?",
+          "vi": "Anh/chị đã đi biển chưa?"
+        }
+      ]
+    },
+    {
+      "pattern": "… What about you?",
+      "vi": "… Còn anh/chị thì sao?",
+      "examples": [
+        {
+          "id": "d04-s3a",
+          "en": "I like football. What about you?",
+          "vi": "Tôi thích bóng đá. Còn anh/chị thì sao?"
+        },
+        {
+          "id": "d04-s3b",
+          "en": "I had a quiet weekend. What about you?",
+          "vi": "Cuối tuần tôi chỉ nghỉ ngơi. Còn anh/chị thì sao?"
+        }
+      ]
+    }
+  ],
+  "dialogue": [
+    {
+      "id": "d04-d01",
+      "speaker": "Nam",
+      "en": "Good morning, John. How are you getting on?",
+      "vi": "Chào buổi sáng, John. Dạo này anh thế nào?"
+    },
+    {
+      "id": "d04-d02",
+      "speaker": "John",
+      "en": "I'm settling in well, thanks. It's very humid today, isn't it?",
+      "vi": "Tôi đang quen dần, cảm ơn anh. Hôm nay trời ẩm quá nhỉ?"
+    },
+    {
+      "id": "d04-d03",
+      "speaker": "Nam",
+      "en": "Yes, it is. It might rain this afternoon. Did you have a good weekend?",
+      "vi": "Vâng. Chiều nay có thể mưa. Cuối tuần của anh vui chứ?"
+    },
+    {
+      "id": "d04-d04",
+      "speaker": "John",
+      "en": "Yes, it was lovely. I went for a long walk and tried some local food. What about you?",
+      "vi": "Vâng, rất vui. Tôi đi dạo khá xa và thử vài món địa phương. Còn anh?"
+    },
+    {
+      "id": "d04-d05",
+      "speaker": "Nam",
+      "en": "Nothing special. I just spent time with my family. How do you find the food here?",
+      "vi": "Không có gì đặc biệt. Tôi chỉ dành thời gian cho gia đình. Anh thấy đồ ăn ở đây thế nào?"
+    },
+    {
+      "id": "d04-d06",
+      "speaker": "John",
+      "en": "It's delicious, but some of it is a bit spicy for me.",
+      "vi": "Rất ngon, nhưng vài món hơi cay với tôi."
+    },
+    {
+      "id": "d04-d07",
+      "speaker": "Nam",
+      "en": "I can recommend something less spicy. Have you tried Vietnamese coffee yet?",
+      "vi": "Tôi có thể gợi ý món ít cay hơn. Anh đã thử cà phê Việt Nam chưa?"
+    },
+    {
+      "id": "d04-d08",
+      "speaker": "John",
+      "en": "Not yet, but I'd love to. Do you fancy one now?",
+      "vi": "Chưa, nhưng tôi rất muốn thử. Anh muốn uống luôn bây giờ không?"
+    },
+    {
+      "id": "d04-d09",
+      "speaker": "Nam",
+      "en": "Good idea. We've got fifteen minutes before the meeting.",
+      "vi": "Ý hay đấy. Chúng ta còn 15 phút trước cuộc họp."
+    },
+    {
+      "id": "d04-d10",
+      "speaker": "John",
+      "en": "Perfect. Is it very strong?",
+      "vi": "Tuyệt. Cà phê có đậm lắm không?"
+    },
+    {
+      "id": "d04-d11",
+      "speaker": "Nam",
+      "en": "Yes, it can be. You can have it with milk if you like.",
+      "vi": "Có thể khá đậm. Nếu thích, anh có thể uống với sữa."
+    },
+    {
+      "id": "d04-d12",
+      "speaker": "John",
+      "en": "That sounds great. Lead the way!",
+      "vi": "Nghe hay đấy. Anh dẫn đường nhé!"
+    }
+  ],
+  "checks": [
+    {
+      "question": "John đã làm gì cuối tuần?",
+      "options": [
+        "Đi dạo và thử món địa phương",
+        "Ở nhà xem bóng đá",
+        "Làm việc cả hai ngày"
+      ],
+      "answer": 0,
+      "explain": "John nói: “I went for a long walk and tried some local food.”"
+    },
+    {
+      "question": "John thấy đồ ăn thế nào?",
+      "options": [
+        "Không ngon",
+        "Ngon và không hề cay",
+        "Ngon nhưng có món hơi cay"
+      ],
+      "answer": 2,
+      "explain": "John nói: “It's delicious, but some of it is a bit spicy for me.”"
+    },
+    {
+      "question": "Họ còn bao nhiêu thời gian trước cuộc họp?",
+      "options": [
+        "5 phút",
+        "15 phút",
+        "50 phút"
+      ],
+      "answer": 1,
+      "explain": "“Fifteen” là 15, nhấn ở âm cuối. “Fifty” là 50, nhấn ở âm đầu."
+    }
+  ],
+  "drills": [
+    {
+      "id": "d04-r1",
+      "question": "How are you getting on?",
+      "questionVi": "Dạo này anh/chị thế nào?",
+      "hints": [
+        "Trả lời ngắn",
+        "Hỏi lại: What about you?"
+      ],
+      "sample": "I'm doing well, thanks. It's been a busy week. What about you?",
+      "sampleVi": "Tôi ổn, cảm ơn. Tuần này khá bận. Còn anh/chị?",
+      "followUp": {
+        "id": "d04-r1f",
+        "question": "Not too bad, thanks. I'm still getting used to the heat.",
+        "questionVi": "Khá ổn, cảm ơn. Tôi vẫn đang quen dần với cái nóng.",
+        "hints": [
+          "Đồng cảm",
+          "Gợi ý uống nhiều nước"
+        ],
+        "sample": "I understand. It's very hot at the moment, so please drink plenty of water.",
+        "sampleVi": "Tôi hiểu. Dạo này trời rất nóng, anh/chị nhớ uống nhiều nước nhé."
+      }
+    },
+    {
+      "id": "d04-r2",
+      "question": "Did you do anything nice at the weekend?",
+      "questionVi": "Cuối tuần anh/chị có làm gì vui không?",
+      "hints": [
+        "I spent time with …",
+        "Hỏi lại"
+      ],
+      "sample": "I spent some time with my family. Did you have a good weekend?",
+      "sampleVi": "Tôi dành thời gian cho gia đình. Cuối tuần của anh/chị vui chứ?",
+      "followUp": {
+        "id": "d04-r2f",
+        "question": "Yes, thanks. I went to the beach for the first time.",
+        "questionVi": "Vui, cảm ơn. Lần đầu tiên tôi đi biển ở đây.",
+        "hints": [
+          "That sounds …",
+          "Hỏi: How did you find it?"
+        ],
+        "sample": "That sounds nice! How did you find it?",
+        "sampleVi": "Nghe vui đấy! Anh/chị thấy thế nào?"
+      }
+    },
+    {
+      "id": "d04-r3",
+      "question": "It's really humid today, isn't it?",
+      "questionVi": "Hôm nay trời ẩm quá nhỉ?",
+      "hints": [
+        "Đồng ý",
+        "Thêm ý về mưa"
+      ],
+      "sample": "Yes, it is. I think it might rain this afternoon.",
+      "sampleVi": "Vâng. Tôi nghĩ chiều nay có thể mưa.",
+      "followUp": {
+        "id": "d04-r3f",
+        "question": "What's the weather usually like at this time of year?",
+        "questionVi": "Thời tiết vào thời gian này trong năm thường thế nào?",
+        "hints": [
+          "It's usually …",
+          "Nóng, mát hay mưa"
+        ],
+        "sample": "It's usually quite rainy, but it changes a lot.",
+        "sampleVi": "Thường khá nhiều mưa, nhưng thời tiết hay thay đổi."
+      }
+    },
+    {
+      "id": "d04-r4",
+      "question": "Do you fancy a coffee before the meeting?",
+      "questionVi": "Anh/chị muốn uống cà phê trước cuộc họp không?",
+      "hints": [
+        "Đồng ý",
+        "Hỏi: Have you tried … yet?"
+      ],
+      "sample": "Yes, good idea. Have you tried Vietnamese coffee yet?",
+      "sampleVi": "Vâng, ý hay đấy. Anh/chị đã thử cà phê Việt Nam chưa?",
+      "followUp": {
+        "id": "d04-r4f",
+        "question": "No, not yet. What's it like?",
+        "questionVi": "Chưa. Cà phê đó thế nào?",
+        "hints": [
+          "Đậm",
+          "Có thể uống với sữa"
+        ],
+        "sample": "It's quite strong, but you can have it with milk.",
+        "sampleVi": "Khá đậm, nhưng anh/chị có thể uống với sữa."
+      }
+    },
+    {
+      "id": "d04-r5",
+      "question": "What do you like doing in your free time?",
+      "questionVi": "Lúc rảnh, anh/chị thích làm gì?",
+      "hints": [
+        "I like + V-ing",
+        "What about you?"
+      ],
+      "sample": "I like playing sport and spending time with my family. What about you?",
+      "sampleVi": "Tôi thích chơi thể thao và dành thời gian cho gia đình. Còn anh/chị?",
+      "followUp": {
+        "id": "d04-r5f",
+        "question": "I'm a big football fan. Anyway, is it time for the meeting?",
+        "questionVi": "Tôi rất mê bóng đá. À mà, đến giờ họp chưa?",
+        "hints": [
+          "Đồng ý",
+          "Kết thúc lịch sự"
+        ],
+        "sample": "Yes, it is. We'd better go. Let's talk about football later.",
+        "sampleVi": "Vâng, đến giờ rồi. Chúng ta nên đi thôi. Nói chuyện bóng đá sau nhé."
+      }
+    }
+  ],
+  "roleplay": {
+    "title": "Trò chuyện trước giờ họp",
+    "situation": "We are having a coffee before a meeting at a fictional project. You arrived in Vietnam two weeks ago. Keep the conversation light and friendly. Do not ask about private family details, money or politics.",
+    "role": "You are John, a friendly British electrical engineer.",
+    "topics": [
+      "how we are both getting on",
+      "the weather and the weekend",
+      "food, coffee and hobbies",
+      "ending the conversation politely before the meeting"
+    ]
+  }
+}

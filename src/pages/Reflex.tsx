@@ -63,8 +63,8 @@ export function Reflex({ lesson, initialMode }: { lesson: Lesson; initialMode: M
     else if (mode === 'extra') drills = shuffle(LESSONS.filter((l) => l.day <= lesson.day).flatMap((l) => l.drills)).slice(0, 8)
     else {
       const old = LESSONS.filter((l) => l.day < lesson.day && state.days[l.day]?.completedAt).flatMap((l) => l.drills)
-      // Chêm 2 câu cũ vào bài mới để không học vẹt theo thứ tự.
-      drills = short ? shuffle(lesson.drills).slice(0, 3) : shuffle([...lesson.drills, ...shuffle(old).slice(0, 2)])
+      // Chêm 1 câu cũ vào bài mới để không học vẹt theo thứ tự.
+      drills = short ? shuffle(lesson.drills).slice(0, 3) : shuffle([...lesson.drills, ...shuffle(old).slice(0, 1)])
     }
     const sessionNotes = mode === 'review' ? notes : []
     return {
@@ -136,7 +136,7 @@ export function Reflex({ lesson, initialMode }: { lesson: Lesson; initialMode: M
       <div className="stack">
         <button className="card action" onClick={() => start('lesson')}>
           <strong>Bài hôm nay</strong>
-          <span>{short ? '3 câu chính, khoảng 8 phút' : `${lesson.drills.length} câu chính kèm câu hỏi nối tiếp, khoảng 20 phút`}</span>
+          <span>{short ? '3 câu chính, khoảng 8 phút' : `${lesson.drills.length} câu mới, thêm 1 câu cũ nếu có, kèm câu hỏi nối tiếp. Khoảng 20 phút`}</span>
         </button>
         <button className="card action" disabled={!due} onClick={() => start('review')}>
           <strong>Ôn tập</strong>
